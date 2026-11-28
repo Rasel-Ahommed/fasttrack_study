@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<!--==========================  Offcanvas Section Start  ==========================-->
+<div class="offcanvas__area">
+    <div class="offcanvas__topbar">
+        <a href="index.html" class="offcanvas__logo"><img class="offcanvas__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+        <span class="menu__close" role="button" aria-label="Close menu"><i class="las la-times"></i></span>
+    </div>
+    <div class="offcanvas__main">
+        <nav class="offcanvas__menu" aria-label="Mobile menu">
+            <ul class="offcanvas__menu-list">
+                <li><a class="offcanvas__menu-link" href="index.html">Home</a></li>
+                <li><a class="offcanvas__menu-link" href="ielts-course.html">IELTS Course</a></li>
+                <li><a class="offcanvas__menu-link" href="pte.html">AI PTE <span class="badge badge--base">Soon</span></a></li>
+                <li><a class="offcanvas__menu-link" href="tools.html">Free Tools</a></li>
+                <li><a class="offcanvas__menu-link" href="blog.html">Blog</a></li>
+                <li><a class="offcanvas__menu-link" href="about.html">About</a></li>
+                <li><a class="offcanvas__menu-link" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas__actions">
+            <a href="register.html" class="btn btn--base w-100">Enroll now</a>
+            <a href="login.html" class="btn btn-outline--base w-100">Log in</a>
+        </div>
+    </div>
+</div>
+<!--==========================  Offcanvas Section End  ==========================-->
+
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header__area">
+    <div class="container">
+        <div class="header__main">
+            <div class="header__logo">
+                <a href="index.html"><img class="header__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+            </div>
+
+            <nav class="header__menu" aria-label="Main menu">
+                <ul class="header__menu-list">
+                    <li class="header__menu-item"><a class="header__menu-link" href="index.html">Home</a></li>
+                    <li class="header__menu-item header__menu-item--sub">
+                        <a class="header__menu-link" href="ielts-course.html">Courses <i
+                                class="las la-angle-down"></i></a>
+                        <ul class="header__submenu">
+                            <li>
+                                <a class="header__submenu-link" href="ielts-course.html">
+                                    <span class="header__submenu-icon"><i class="las la-book-open"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">IELTS Course</span>
+                                        <span class="header__submenu-text">Academic and General Training</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="header__submenu-link" href="pte.html">
+                                    <span class="header__submenu-icon"><i class="las la-robot"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">AI PTE <span
+                                                class="badge badge--base">Soon</span></span>
+                                        <span class="header__submenu-text">AI scoring and mock tests</span>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="tools.html">Free Tools</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="blog.html">Blog</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="about.html">About</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__widgets">
+                <a href="login.html" class="header__login-link"><i class="las la-user"></i> Log in</a>
+                <a href="register.html" class="btn btn--base">Enroll now</a>
+            </div>
+            <span class="menu__open" role="button" aria-label="Open menu"><i class="las la-bars"></i></span>
+        </div>
+    </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+
+<main>
+
+    <!-- ==================== Page Header Start Here ==================== -->
+<section class="page-header">
+    <div class="container">
+        <nav class="page-header__crumbs" aria-label="Breadcrumb">
+            <a href="index.html" class="page-header__crumb-link">Home</a>
+            <i class="las la-angle-right"></i>
+            <span class="page-header__crumb-current">Blog</span>
+        </nav>
+        <h1 class="page-header__title">IELTS tips and study guides</h1>
+        <p class="page-header__desc">Short, practical articles from our teachers. Learn one new thing in under 10 minutes.</p>
+    </div>
+</section>
+<!-- ==================== Page Header End Here ==================== -->
+
+
+    <section class="blog-list py-120">
+        <div class="container">
+            <!-- Featured -->
+            <article class="blog-featured">
+                <a href="blog-details.html" class="blog-featured__thumb">
+                    <img class="fit--img" src="assets/images/thumbs/ielts.jpg"
+                        alt="Student practicing IELTS Writing with notes and a laptop">
+                </a>
+                <div class="blog-featured__body">
+                    <div class="post-card__meta">
+                        <span class="post-card__cat">Featured &middot; Writing</span>
+                        <span class="post-card__date">Nov 18, 2026 &middot; 6 min read</span>
+                    </div>
+                    <h2 class="blog-featured__title"><a class="post-card__link" href="blog-details.html">7 habits that
+                            raise your IELTS Writing score</a></h2>
+                    <p class="blog-featured__desc">Most students lose marks in Writing because they don't know what
+                        the examiner wants. These seven daily habits fix that.</p>
+                    <a href="blog-details.html" class="btn btn--base align-self-start">Read article <i
+                            class="las la-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- Filter -->
+            <div class="blog-filter" role="group" aria-label="Filter articles">
+                <button type="button" class="blog-filter__btn active" data-filter="all">All</button>
+                <button type="button" class="blog-filter__btn" data-filter="writing">Writing</button>
+                <button type="button" class="blog-filter__btn" data-filter="reading">Reading</button>
+                <button type="button" class="blog-filter__btn" data-filter="listening">Listening</button>
+                <button type="button" class="blog-filter__btn" data-filter="speaking">Speaking</button>
+                <button type="button" class="blog-filter__btn" data-filter="abroad">Study abroad</button>
+            </div>
+
+            <div class="row g-4" data-filter-grid>
+                <div class="col-lg-4 col-md-6" data-category="abroad">
+                    <article class="post-card">
+                        <a href="blog-details.html" class="post-card__thumb"><img class="post-card__img fit--img"
+                                src="assets/images/thumbs/au.jpg" alt="UK and EU flags"></a>
+                        <div class="post-card__body">
+                            <div class="post-card__meta"><span class="post-card__cat">Study abroad</span><span
+                                    class="post-card__date">Nov 12, 2026 &middot; 5 min read</span></div>
+                            <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">UK, Canada
+                                    or Australia? The band score each one asks for</a></h3>
+                            <a href="blog-details.html" class="post-card__more">Read article <i
+                                    class="las la-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6" data-category="reading">
+                    <article class="post-card">
+                        <a href="blog-details.html" class="post-card__thumb"><img class="post-card__img fit--img"
+                                src="assets/images/thumbs/enroll.jpg" alt="IELTS course on a laptop"></a>
+                        <div class="post-card__body">
+                            <div class="post-card__meta"><span class="post-card__cat">Reading</span><span
+                                    class="post-card__date">Nov 08, 2026 &middot; 7 min read</span></div>
+                            <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">True, False
+                                    or Not Given: the simple rule most students miss</a></h3>
+                            <a href="blog-details.html" class="post-card__more">Read article <i
+                                    class="las la-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6" data-category="speaking">
+                    <article class="post-card">
+                        <a href="blog-details.html" class="post-card__thumb"><img class="post-card__img fit--img"
+                                src="assets/images/thumbs/harbour.jpg" alt="Sydney skyline"></a>
+                        <div class="post-card__body">
+                            <div class="post-card__meta"><span class="post-card__cat">Speaking</span><span
+                                    class="post-card__date">Nov 02, 2026 &middot; 5 min read</span></div>
+                            <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">How to
+                                    sound natural in Speaking Part 2 without memorizing</a></h3>
+                            <a href="blog-details.html" class="post-card__more">Read article <i
+                                    class="las la-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6" data-category="listening">
+                    <article class="post-card">
+                        <a href="blog-details.html" class="post-card__thumb"><img class="post-card__img fit--img"
+                                src="assets/images/thumbs/hero.jpg" alt="IELTS books and a passport"></a>
+                        <div class="post-card__body">
+                            <div class="post-card__meta"><span class="post-card__cat">Listening</span><span
+                                    class="post-card__date">Oct 27, 2026 &middot; 4 min read</span></div>
+                            <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">Maps and
+                                    plans: a Listening method that works</a></h3>
+                            <a href="blog-details.html" class="post-card__more">Read article <i
+                                    class="las la-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6" data-category="writing">
+                    <article class="post-card">
+                        <a href="blog-details.html" class="post-card__thumb"><img class="post-card__img fit--img"
+                                src="assets/images/thumbs/ielts.jpg" alt="Student writing notes"></a>
+                        <div class="post-card__body">
+                            <div class="post-card__meta"><span class="post-card__cat">Writing</span><span
+                                    class="post-card__date">Oct 20, 2026 &middot; 6 min read</span></div>
+                            <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">Task 1
+                                    charts: what to write in each paragraph</a></h3>
+                            <a href="blog-details.html" class="post-card__more">Read article <i
+                                    class="las la-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6" data-category="abroad">
+                    <article class="post-card">
+                        <a href="blog-details.html" class="post-card__thumb"><img class="post-card__img fit--img"
+                                src="assets/images/thumbs/destination.jpg" alt="Student looking at Sydney Harbour"></a>
+                        <div class="post-card__body">
+                            <div class="post-card__meta"><span class="post-card__cat">Study abroad</span><span
+                                    class="post-card__date">Oct 14, 2026 &middot; 8 min read</span></div>
+                            <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">From Band 6
+                                    to 7.5 in eight weeks: one student's plan</a></h3>
+                            <a href="blog-details.html" class="post-card__more">Read article <i
+                                    class="las la-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <p class="blog-empty" data-filter-empty>No articles in this topic yet. Try another one.</p>
+
+            <nav class="blog-pager" aria-label="Pages">
+                <span class="blog-pager__btn blog-pager__btn--disabled"><i class="las la-arrow-left"></i>
+                    Previous</span>
+                <span class="blog-pager__info">Page 1 of 3</span>
+                <a class="blog-pager__btn" href="#">Next <i class="las la-arrow-right"></i></a>
+            </nav>
+        </div>
+    </section>
+
+</main>
+<!--==========================  Footer Section Start  ==========================-->
+<footer class="footer">
+  <div class="container">
+    <!-- Newsletter -->
+    <div class="row footer__top align-items-center">
+      <div class="col-lg-6">
+        <h2 class="footer__heading">Get study tips and course offers by email.</h2>
+        <p class="footer__subtext">One short email per week. Unsubscribe any time.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="footer__form" action="#" data-demo-form data-success="Thanks! Please check your inbox to confirm.">
+          <input type="email" class="form-control footer__form-input" placeholder="Your email address"
+            aria-label="Your email address" required>
+          <button type="submit" class="btn btn--base footer__form-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="row footer__main">
+      <div class="col-lg-4">
+        <div class="footer__about">
+          <a class="footer__logo" href="index.html">
+            <img class="footer__logo-image" src="assets/images/logo/logo.png" alt="Fast Track International home">
+          </a>
+          <p class="footer__desc">Online IELTS preparation for students who want to study, work or live abroad. Our
+            AI-powered PTE platform is coming soon.</p>
+          <ul class="social__icon dark__social footer__social">
+            <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+            <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Courses</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="ielts-course.html">IELTS Course</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="pte.html">AI PTE (soon)</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="index.html#pricing">Pricing</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="tools.html">Free Tools</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Company</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="about.html">About us</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="blog.html">Blog</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="contact.html">Contact</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="login.html">Student portal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-4">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Contact</h3>
+          <ul class="footer__group-list">
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-map-marker"></i></span>
+              <span class="footer__contact-text">Office address, add here</span>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-phone"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="tel:+8801000000000">+880 1XXX-XXXXXX</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-envelope"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="mailto:email@your-domain.com">email@your-domain.com</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-clock"></i></span>
+              <span class="footer__contact-text">Sat to Thu, 10 AM to 8 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer__bottom">
+      <p class="footer__copyright">&copy; 2026 Fast Track International. All rights reserved.</p>
+      <p class="footer__tagline">IELTS and PTE online learning</p>
+    </div>
+  </div>
+</footer>
+<!--==========================  Footer Section End  ==========================-->
+
+<!--==========================  Sticky Offer Tab Start  ==========================-->
+<aside class="promo-tab" data-promo aria-label="Limited offer">
+  <button type="button" class="promo-tab__toggle" data-promo-toggle aria-expanded="false" aria-controls="promoPanel">
+    <i class="promo-tab__icon las la-gift"></i>
+    <span class="promo-tab__value">70%</span>
+    <span class="promo-tab__label">OFF</span>
+  </button>
+
+  <div class="promo-tab__panel" id="promoPanel">
+    <button type="button" class="promo-tab__close" data-promo-close aria-label="Close offer"><i
+        class="las la-times"></i></button>
+    <span class="promo-tab__eyebrow">Limited time offer</span>
+    <h3 class="promo-tab__title">Complete IELTS Course</h3>
+    <div class="promo-tab__price">
+      <span class="promo-tab__amount">&#2547;6,000</span>
+      <span class="promo-tab__old">&#2547;20,000</span>
+    </div>
+    <span class="promo-tab__ends">Offer ends in</span>
+    <!-- Set the offer end date here -->
+    <div class="promo-tab__timer" data-countdown="2026-12-31T23:59:59+06:00">
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-days>00</span>Days</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-hours>00</span>Hrs</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-minutes>00</span>Min</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-seconds>00</span>Sec</span>
+    </div>
+    <a href="register.html?plan=complete" class="btn btn--base w-100">Claim 70% off <i
+        class="las la-arrow-right"></i></a>
+  </div>
+</aside>
+<!--==========================  Sticky Offer Tab End  ==========================-->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

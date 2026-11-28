@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<!--==========================  Offcanvas Section Start  ==========================-->
+<div class="offcanvas__area">
+    <div class="offcanvas__topbar">
+        <a href="index.html" class="offcanvas__logo"><img class="offcanvas__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+        <span class="menu__close" role="button" aria-label="Close menu"><i class="las la-times"></i></span>
+    </div>
+    <div class="offcanvas__main">
+        <nav class="offcanvas__menu" aria-label="Mobile menu">
+            <ul class="offcanvas__menu-list">
+                <li><a class="offcanvas__menu-link" href="index.html">Home</a></li>
+                <li><a class="offcanvas__menu-link" href="ielts-course.html">IELTS Course</a></li>
+                <li><a class="offcanvas__menu-link" href="pte.html">AI PTE <span class="badge badge--base">Soon</span></a></li>
+                <li><a class="offcanvas__menu-link" href="tools.html">Free Tools</a></li>
+                <li><a class="offcanvas__menu-link" href="blog.html">Blog</a></li>
+                <li><a class="offcanvas__menu-link" href="about.html">About</a></li>
+                <li><a class="offcanvas__menu-link" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas__actions">
+            <a href="register.html" class="btn btn--base w-100">Enroll now</a>
+            <a href="login.html" class="btn btn-outline--base w-100">Log in</a>
+        </div>
+    </div>
+</div>
+<!--==========================  Offcanvas Section End  ==========================-->
+
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header__area">
+    <div class="container">
+        <div class="header__main">
+            <div class="header__logo">
+                <a href="index.html"><img class="header__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+            </div>
+
+            <nav class="header__menu" aria-label="Main menu">
+                <ul class="header__menu-list">
+                    <li class="header__menu-item"><a class="header__menu-link" href="index.html">Home</a></li>
+                    <li class="header__menu-item header__menu-item--sub">
+                        <a class="header__menu-link" href="ielts-course.html">Courses <i
+                                class="las la-angle-down"></i></a>
+                        <ul class="header__submenu">
+                            <li>
+                                <a class="header__submenu-link" href="ielts-course.html">
+                                    <span class="header__submenu-icon"><i class="las la-book-open"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">IELTS Course</span>
+                                        <span class="header__submenu-text">Academic and General Training</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="header__submenu-link" href="pte.html">
+                                    <span class="header__submenu-icon"><i class="las la-robot"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">AI PTE <span
+                                                class="badge badge--base">Soon</span></span>
+                                        <span class="header__submenu-text">AI scoring and mock tests</span>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="tools.html">Free Tools</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="blog.html">Blog</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="about.html">About</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__widgets">
+                <a href="login.html" class="header__login-link"><i class="las la-user"></i> Log in</a>
+                <a href="register.html" class="btn btn--base">Enroll now</a>
+            </div>
+            <span class="menu__open" role="button" aria-label="Open menu"><i class="las la-bars"></i></span>
+        </div>
+    </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+
+<main>
+
+    <!-- ==================== Page Header Start Here ==================== -->
+<section class="page-header">
+    <div class="container">
+        <nav class="page-header__crumbs" aria-label="Breadcrumb">
+            <a href="index.html" class="page-header__crumb-link">Home</a>
+            <i class="las la-angle-right"></i>
+            <span class="page-header__crumb-current">IELTS Course</span>
+        </nav>
+        <h1 class="page-header__title">Complete IELTS Course</h1>
+        <p class="page-header__desc">Live classes, video lessons, marked writing and 20 mock tests. One course for Academic and General Training.</p>
+    </div>
+</section>
+<!-- ==================== Page Header End Here ==================== -->
+
+
+    <!--==========================  Course Detail Start  ==========================-->
+    <section class="course-detail py-120">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-8">
+                    <!-- At a glance -->
+                    <div class="course-detail__block">
+                        <h2 class="course-detail__heading">Course at a glance</h2>
+                        <div class="glance">
+                            <div class="glance__item">
+                                <span class="glance__icon"><i class="las la-calendar"></i></span>
+                                <span class="glance__label">Access</span>
+                                <span class="glance__value">6 months</span>
+                            </div>
+                            <div class="glance__item">
+                                <span class="glance__icon"><i class="las la-play-circle"></i></span>
+                                <span class="glance__label">Video lessons</span>
+                                <span class="glance__value">60+</span>
+                            </div>
+                            <div class="glance__item">
+                                <span class="glance__icon"><i class="las la-video"></i></span>
+                                <span class="glance__label">Live classes</span>
+                                <span class="glance__value">40 hours</span>
+                            </div>
+                            <div class="glance__item">
+                                <span class="glance__icon"><i class="las la-laptop"></i></span>
+                                <span class="glance__label">Mock tests</span>
+                                <span class="glance__value">20 full tests</span>
+                            </div>
+                            <div class="glance__item">
+                                <span class="glance__icon"><i class="las la-signal"></i></span>
+                                <span class="glance__label">Starting level</span>
+                                <span class="glance__value">Band 5.0 and up</span>
+                            </div>
+                            <div class="glance__item">
+                                <span class="glance__icon"><i class="las la-certificate"></i></span>
+                                <span class="glance__label">Certificate</span>
+                                <span class="glance__value">Yes, digital</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Who it's for -->
+                    <div class="course-detail__block">
+                        <h2 class="course-detail__heading">Who this course is for</h2>
+                        <div class="fit-list">
+                            <div class="fit-list__item">
+                                <span class="fit-list__icon"><i class="las la-graduation-cap"></i></span>
+                                <h3 class="fit-list__title">Students</h3>
+                                <p class="fit-list__text">You need a band score for a university in the UK, Canada,
+                                    Australia or the US.</p>
+                                <span class="fit-list__tag"><i class="las la-university"></i> IELTS Academic</span>
+                            </div>
+                            <div class="fit-list__item">
+                                <span class="fit-list__icon"><i class="las la-briefcase"></i></span>
+                                <h3 class="fit-list__title">Working people</h3>
+                                <p class="fit-list__text">You need IELTS for a job or a skilled work visa and can study
+                                    one hour a day.</p>
+                                <span class="fit-list__tag"><i class="las la-passport"></i> General Training</span>
+                            </div>
+                            <div class="fit-list__item">
+                                <span class="fit-list__icon"><i class="las la-redo-alt"></i></span>
+                                <h3 class="fit-list__title">Retakers</h3>
+                                <p class="fit-list__text">You took the test before and missed your target by half a
+                                    band or more.</p>
+                                <span class="fit-list__tag"><i class="las la-chart-line"></i> Academic &amp; General</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Syllabus -->
+                    <div class="course-detail__block" id="syllabus">
+                        <h2 class="course-detail__heading">Full syllabus</h2>
+                        <div class="accordion" id="syllabusAccordion">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#syl1" aria-expanded="true" aria-controls="syl1">
+                                        <span class="syllabus__no">01</span> Listening
+                                        <span class="syllabus__meta">14 lessons</span>
+                                    </button>
+                                </h3>
+                                <div id="syl1" class="accordion-collapse collapse show"
+                                    data-bs-parent="#syllabusAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="syllabus__list">
+                                            <li class="syllabus__item">Test format and timing</li>
+                                            <li class="syllabus__item">Forms, notes and tables</li>
+                                            <li class="syllabus__item">Maps and plans</li>
+                                            <li class="syllabus__item">Multiple choice and matching</li>
+                                            <li class="syllabus__item">Spelling and number traps</li>
+                                            <li class="syllabus__item">3 full Listening mock tests</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#syl2" aria-expanded="false" aria-controls="syl2">
+                                        <span class="syllabus__no">02</span> Reading
+                                        <span class="syllabus__meta">15 lessons</span>
+                                    </button>
+                                </h3>
+                                <div id="syl2" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="syllabus__list">
+                                            <li class="syllabus__item">Skimming and scanning</li>
+                                            <li class="syllabus__item">True, False or Not Given</li>
+                                            <li class="syllabus__item">Matching headings and information</li>
+                                            <li class="syllabus__item">Sentence and summary completion</li>
+                                            <li class="syllabus__item">Time plan for three passages</li>
+                                            <li class="syllabus__item">3 full Reading mock tests</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#syl3" aria-expanded="false" aria-controls="syl3">
+                                        <span class="syllabus__no">03</span> Writing
+                                        <span class="syllabus__meta">16 lessons</span>
+                                    </button>
+                                </h3>
+                                <div id="syl3" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="syllabus__list">
+                                            <li class="syllabus__item">The four marking criteria</li>
+                                            <li class="syllabus__item">Task 1: charts, maps and processes</li>
+                                            <li class="syllabus__item">Task 1 letters (General Training)</li>
+                                            <li class="syllabus__item">Task 2: plan an essay in 5 minutes</li>
+                                            <li class="syllabus__item">Grammar and vocabulary for a higher band</li>
+                                            <li class="syllabus__item">12 essays marked by a teacher</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#syl4" aria-expanded="false" aria-controls="syl4">
+                                        <span class="syllabus__no">04</span> Speaking
+                                        <span class="syllabus__meta">15 lessons</span>
+                                    </button>
+                                </h3>
+                                <div id="syl4" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="syllabus__list">
+                                            <li class="syllabus__item">Part 1: short, natural answers</li>
+                                            <li class="syllabus__item">Part 2: the 2 minute talk</li>
+                                            <li class="syllabus__item">Part 3: give and support opinions</li>
+                                            <li class="syllabus__item">Pronunciation and fluency</li>
+                                            <li class="syllabus__item">Common topics with sample answers</li>
+                                            <li class="syllabus__item">4 live mock interviews</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Schedule -->
+                    <div class="course-detail__block">
+                        <h2 class="course-detail__heading">Weekly live class schedule</h2>
+                        <p class="course-detail__text">All times are Bangladesh time (GMT+6). Every class is recorded.
+                        </p>
+                        <div class="schedule">
+                            <div class="schedule__row schedule__row--head">
+                                <span class="schedule__cell">Day</span>
+                                <span class="schedule__cell">Time</span>
+                                <span class="schedule__cell">Class</span>
+                            </div>
+                            <div class="schedule__row">
+                                <span class="schedule__cell schedule__day">Saturday</span>
+                                <span class="schedule__cell">8:00 PM</span>
+                                <span class="schedule__cell">Listening and Reading strategies</span>
+                            </div>
+                            <div class="schedule__row">
+                                <span class="schedule__cell schedule__day">Monday</span>
+                                <span class="schedule__cell">8:00 PM</span>
+                                <span class="schedule__cell">Writing Task 1 and Task 2</span>
+                            </div>
+                            <div class="schedule__row">
+                                <span class="schedule__cell schedule__day">Wednesday</span>
+                                <span class="schedule__cell">8:00 PM</span>
+                                <span class="schedule__cell">Speaking practice in small groups</span>
+                            </div>
+                            <div class="schedule__row">
+                                <span class="schedule__cell schedule__day">Friday</span>
+                                <span class="schedule__cell">10:00 AM</span>
+                                <span class="schedule__cell">Mock test review and Q&amp;A</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Teachers -->
+                    <div class="course-detail__block mb-0">
+                        <h2 class="course-detail__heading">Your teachers</h2>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="teacher">
+                                    <img class="teacher__avatar" src="assets/images/teachers/farhana-rahman.jpg" alt="Farhana Rahman">
+                                    <h3 class="teacher__name">Farhana Rahman</h3>
+                                    <span class="teacher__role">Writing and Speaking</span>
+                                    <span class="teacher__meta"><i class="las la-star"></i> IELTS 8.5 &middot; 9 years
+                                        teaching</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="teacher">
+                                    <img class="teacher__avatar" src="assets/images/teachers/mahmud-islam.jpg" alt="Mahmud Islam">
+                                    <h3 class="teacher__name">Mahmud Islam</h3>
+                                    <span class="teacher__role">Reading and Listening</span>
+                                    <span class="teacher__meta"><i class="las la-star"></i> IELTS 8.0 &middot; 7 years
+                                        teaching</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="teacher">
+                                    <img class="teacher__avatar" src="assets/images/teachers/anika-chowdhury.jpg" alt="Anika Chowdhury">
+                                    <h3 class="teacher__name">Anika Chowdhury</h3>
+                                    <span class="teacher__role">Speaking coach</span>
+                                    <span class="teacher__meta"><i class="las la-star"></i> CELTA &middot; 6 years
+                                        teaching</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enroll card -->
+                <div class="col-lg-4">
+                    <aside class="enroll-card">
+                        <div class="enroll-card__top">
+                            <span class="badge badge--base">70% off this month</span>
+                            <div class="enroll-card__price">
+                                <span class="enroll-card__amount">&#2547;6,000</span>
+                                <span class="enroll-card__old">&#2547;20,000</span>
+                            </div>
+                            <p class="enroll-card__note">One-time payment. 6 months of access.</p>
+                        </div>
+                        <ul class="enroll-card__list">
+                            <li class="enroll-card__item"><i class="las la-check"></i> 60+ video lessons</li>
+                            <li class="enroll-card__item"><i class="las la-check"></i> 40 hours of live classes</li>
+                            <li class="enroll-card__item"><i class="las la-check"></i> 20 full mock tests</li>
+                            <li class="enroll-card__item"><i class="las la-check"></i> 12 marked writing tasks</li>
+                            <li class="enroll-card__item"><i class="las la-check"></i> 4 speaking sessions</li>
+                            <li class="enroll-card__item"><i class="las la-check"></i> Digital certificate</li>
+                        </ul>
+                        <div class="enroll-card__actions">
+                            <a href="register.html?plan=complete" class="btn btn--base w-100">Enroll now</a>
+                            <a href="register.html" class="btn btn-outline--base w-100">Take the free level test</a>
+                        </div>
+                        <p class="enroll-card__guarantee"><i class="las la-shield-alt"></i> Full refund in the first 7
+                            days</p>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==========================  Course Detail End  ==========================-->
+
+    <!--========================== Results Section Start ==========================-->
+<section class="results py-120" id="results">
+    <div class="container">
+        <div class="section__heading section__heading--split">
+            <div>
+                <span class="section__heading-subtitle">Student results</span>
+                <h2 class="section__heading-title mb-0">Real students. Real band scores.</h2>
+            </div>
+            <p class="section__heading-desc">Every score below is from an official IELTS test report, shared with the
+                student's permission.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Summary -->
+            <div class="col-lg-4">
+                <div class="results__summary">
+                    <span class="results__summary-label">Average improvement</span>
+                    <div class="results__summary-gain">+1.0 <span class="results__summary-unit">band</span></div>
+                    <p class="results__summary-text">Across students who finished the Complete IELTS course in 2026.</p>
+
+                    <dl class="results__facts">
+                        <div class="results__fact">
+                            <dt class="results__fact-key">Reached their target</dt>
+                            <dd class="results__fact-value">9 in 10</dd>
+                        </div>
+                        <div class="results__fact">
+                            <dt class="results__fact-key">Average study time</dt>
+                            <dd class="results__fact-value">8 weeks</dd>
+                        </div>
+                        <div class="results__fact">
+                            <dt class="results__fact-key">Mock tests per student</dt>
+                            <dd class="results__fact-value">12</dd>
+                        </div>
+                    </dl>
+
+                    <a href="register.html" class="btn btn--base w-100">Take the free level test <i
+                            class="las la-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Stories -->
+            <div class="col-lg-8">
+                <div class="results__grid">
+                    <article class="result-card" data-reveal>
+                        <div class="result-card__head">
+                            <div class="result-card__score">
+                                <span class="result-card__band result-card__band--from">6.0</span>
+                                <i class="las la-arrow-right"></i>
+                                <span class="result-card__band">7.5</span>
+                            </div>
+                            <span class="result-card__gain">+1.5</span>
+                        </div>
+                        <div class="result-card__track" data-from="6" data-to="7.5" aria-hidden="true">
+                            <span class="result-card__track-start"></span>
+                            <span class="result-card__track-gain"></span>
+                        </div>
+                        <div class="result-card__scale" aria-hidden="true"><span class="result-card__scale-min">Band 4</span><span class="result-card__scale-max">Band 9</span></div>
+                        <p class="result-card__quote">"The marked essays changed everything. I finally understood why
+                            my Writing score was stuck at 6."</p>
+                        <div class="result-card__person">
+                            <img class="result-card__avatar" src="assets/images/students/student-1.jpg" alt="Nusrat Jahan" width="48" height="48" loading="lazy">
+                            <span class="result-card__info">
+                                <span class="result-card__name">Nusrat Jahan</span>
+                                <span class="result-card__goal">Master's in Canada &middot; 8 weeks</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="result-card" data-reveal>
+                        <div class="result-card__head">
+                            <div class="result-card__score">
+                                <span class="result-card__band result-card__band--from">5.5</span>
+                                <i class="las la-arrow-right"></i>
+                                <span class="result-card__band">6.5</span>
+                            </div>
+                            <span class="result-card__gain">+1.0</span>
+                        </div>
+                        <div class="result-card__track" data-from="5.5" data-to="6.5" aria-hidden="true">
+                            <span class="result-card__track-start"></span>
+                            <span class="result-card__track-gain"></span>
+                        </div>
+                        <div class="result-card__scale" aria-hidden="true"><span class="result-card__scale-min">Band 4</span><span class="result-card__scale-max">Band 9</span></div>
+                        <p class="result-card__quote">"Live speaking sessions helped me stop freezing. My teacher told
+                            me exactly what to fix each week."</p>
+                        <div class="result-card__person">
+                            <img class="result-card__avatar" src="assets/images/students/student-2.jpg" alt="Rafiq Hasan" width="48" height="48" loading="lazy">
+                            <span class="result-card__info">
+                                <span class="result-card__name">Rafiq Hasan</span>
+                                <span class="result-card__goal">Work visa, Australia &middot; 10 weeks</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="result-card" data-reveal>
+                        <div class="result-card__head">
+                            <div class="result-card__score">
+                                <span class="result-card__band result-card__band--from">7.0</span>
+                                <i class="las la-arrow-right"></i>
+                                <span class="result-card__band">8.0</span>
+                            </div>
+                            <span class="result-card__gain">+1.0</span>
+                        </div>
+                        <div class="result-card__track" data-from="7.0" data-to="8.0" aria-hidden="true">
+                            <span class="result-card__track-start"></span>
+                            <span class="result-card__track-gain"></span>
+                        </div>
+                        <div class="result-card__scale" aria-hidden="true"><span class="result-card__scale-min">Band 4</span><span class="result-card__scale-max">Band 9</span></div>
+                        <p class="result-card__quote">"The mock tests felt exactly like the real computer test. On exam
+                            day nothing surprised me."</p>
+                        <div class="result-card__person">
+                            <img class="result-card__avatar" src="assets/images/students/student-3.jpg" alt="Tanvir Ahmed" width="48" height="48" loading="lazy">
+                            <span class="result-card__info">
+                                <span class="result-card__name">Tanvir Ahmed</span>
+                                <span class="result-card__goal">University in the UK &middot; 6 weeks</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="result-card" data-reveal>
+                        <div class="result-card__head">
+                            <div class="result-card__score">
+                                <span class="result-card__band result-card__band--from">6.0</span>
+                                <i class="las la-arrow-right"></i>
+                                <span class="result-card__band">7.0</span>
+                            </div>
+                            <span class="result-card__gain">+1.0</span>
+                        </div>
+                        <div class="result-card__track" data-from="6.0" data-to="7.0" aria-hidden="true">
+                            <span class="result-card__track-start"></span>
+                            <span class="result-card__track-gain"></span>
+                        </div>
+                        <div class="result-card__scale" aria-hidden="true"><span class="result-card__scale-min">Band 4</span><span class="result-card__scale-max">Band 9</span></div>
+                        <p class="result-card__quote">"I work full time, so the recorded lessons were perfect. I studied
+                            one hour every night after work."</p>
+                        <div class="result-card__person">
+                            <img class="result-card__avatar" src="assets/images/students/student-4.jpg" alt="Sadia Karim" width="48" height="48" loading="lazy">
+                            <span class="result-card__info">
+                                <span class="result-card__name">Sadia Karim</span>
+                                <span class="result-card__goal">Nursing job in the UK &middot; 12 weeks</span>
+                            </span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Results Section End ==========================-->
+
+    <!--========================== FAQ Section Start ==========================-->
+<section class="faq py-120" id="faq">
+    <div class="container">
+        <div class="row gy-5">
+            <div class="col-lg-4">
+                <div class="section__heading section__heading--left mb-4">
+                    <span class="section__heading-subtitle">FAQ</span>
+                    <h2 class="section__heading-title">Questions students often ask</h2>
+                    <p class="section__heading-desc">Can't find your answer? Our team replies within a few hours.</p>
+                </div>
+                <div class="faq__help">
+                    <span class="faq__help-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                    <div>
+                        <span class="faq__help-title">Chat with an advisor</span>
+                        <a class="faq__help-link" href="https://wa.me/" target="_blank" rel="noopener">Open WhatsApp <i
+                                class="las la-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7 offset-lg-1">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">Is the course for
+                                Academic or General Training?</button>
+                        </h3>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Both. Listening and Speaking are the same for both tests. For
+                                Reading and Writing, you choose your track when you sign up and get the right lessons
+                                and mock tests.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">How long does it take
+                                to improve my band score?</button>
+                        </h3>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Most students gain 0.5 to 1.0 band in 6 to 10 weeks with about
+                                one hour of study per day. Your free level test gives you a personal time plan.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">What if I miss a live
+                                class?</button>
+                        </h3>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Every live class is recorded. You can watch it later in your
+                                student dashboard at any time during your access period.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Are the mock tests like
+                                the real computer test?</button>
+                        </h3>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Yes. Our mock tests use the same layout, timing and question
+                                types as IELTS on computer, so test day feels familiar.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">How do I pay?</button>
+                        </h3>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">You can pay with bKash, Nagad, bank transfer or card. You get
+                                access to your dashboard right after payment.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== FAQ Section End ==========================-->
+
+    <!--========================== CTA Section Start ==========================-->
+<section class="cta">
+    <div class="container">
+        <div class="cta__box">
+            <div class="cta__content">
+                <span class="cta__label">Start today</span>
+                <h2 class="cta__title">Find out your band score in 30 minutes. It's free.</h2>
+                <p class="cta__desc">Take the free level test, get a study plan, and see how fast you can reach your
+                    target.</p>
+            </div>
+            <div class="cta__actions">
+                <a href="register.html" class="btn cta__btn">Take the free test <i class="las la-arrow-right"></i></a>
+                <a href="contact.html" class="btn cta__btn-outline">Talk to an advisor</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== CTA Section End ==========================-->
+
+
+</main>
+<!--==========================  Footer Section Start  ==========================-->
+<footer class="footer">
+  <div class="container">
+    <!-- Newsletter -->
+    <div class="row footer__top align-items-center">
+      <div class="col-lg-6">
+        <h2 class="footer__heading">Get study tips and course offers by email.</h2>
+        <p class="footer__subtext">One short email per week. Unsubscribe any time.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="footer__form" action="#" data-demo-form data-success="Thanks! Please check your inbox to confirm.">
+          <input type="email" class="form-control footer__form-input" placeholder="Your email address"
+            aria-label="Your email address" required>
+          <button type="submit" class="btn btn--base footer__form-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="row footer__main">
+      <div class="col-lg-4">
+        <div class="footer__about">
+          <a class="footer__logo" href="index.html">
+            <img class="footer__logo-image" src="assets/images/logo/logo.png" alt="Fast Track International home">
+          </a>
+          <p class="footer__desc">Online IELTS preparation for students who want to study, work or live abroad. Our
+            AI-powered PTE platform is coming soon.</p>
+          <ul class="social__icon dark__social footer__social">
+            <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+            <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Courses</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="ielts-course.html">IELTS Course</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="pte.html">AI PTE (soon)</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="index.html#pricing">Pricing</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="tools.html">Free Tools</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Company</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="about.html">About us</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="blog.html">Blog</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="contact.html">Contact</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="login.html">Student portal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-4">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Contact</h3>
+          <ul class="footer__group-list">
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-map-marker"></i></span>
+              <span class="footer__contact-text">Office address, add here</span>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-phone"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="tel:+8801000000000">+880 1XXX-XXXXXX</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-envelope"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="mailto:email@your-domain.com">email@your-domain.com</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-clock"></i></span>
+              <span class="footer__contact-text">Sat to Thu, 10 AM to 8 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer__bottom">
+      <p class="footer__copyright">&copy; 2026 Fast Track International. All rights reserved.</p>
+      <p class="footer__tagline">IELTS and PTE online learning</p>
+    </div>
+  </div>
+</footer>
+<!--==========================  Footer Section End  ==========================-->
+
+<!--==========================  Sticky Offer Tab Start  ==========================-->
+<aside class="promo-tab" data-promo aria-label="Limited offer">
+  <button type="button" class="promo-tab__toggle" data-promo-toggle aria-expanded="false" aria-controls="promoPanel">
+    <i class="promo-tab__icon las la-gift"></i>
+    <span class="promo-tab__value">70%</span>
+    <span class="promo-tab__label">OFF</span>
+  </button>
+
+  <div class="promo-tab__panel" id="promoPanel">
+    <button type="button" class="promo-tab__close" data-promo-close aria-label="Close offer"><i
+        class="las la-times"></i></button>
+    <span class="promo-tab__eyebrow">Limited time offer</span>
+    <h3 class="promo-tab__title">Complete IELTS Course</h3>
+    <div class="promo-tab__price">
+      <span class="promo-tab__amount">&#2547;6,000</span>
+      <span class="promo-tab__old">&#2547;20,000</span>
+    </div>
+    <span class="promo-tab__ends">Offer ends in</span>
+    <!-- Set the offer end date here -->
+    <div class="promo-tab__timer" data-countdown="2026-12-31T23:59:59+06:00">
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-days>00</span>Days</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-hours>00</span>Hrs</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-minutes>00</span>Min</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-seconds>00</span>Sec</span>
+    </div>
+    <a href="register.html?plan=complete" class="btn btn--base w-100">Claim 70% off <i
+        class="las la-arrow-right"></i></a>
+  </div>
+</aside>
+<!--==========================  Sticky Offer Tab End  ==========================-->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

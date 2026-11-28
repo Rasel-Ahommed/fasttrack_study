@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<main>
+    <section class="auth auth--login">
+        <div class="auth__aside">
+            <span class="auth__shape auth__shape--one"></span>
+            <span class="auth__shape auth__shape--two"></span>
+
+            <a href="index.html" class="auth__logo"><img class="auth__logo-img" src="assets/images/logo/logo.png"
+                    alt="Fast Track International home"></a>
+
+            <div class="auth__aside-body">
+                <span class="auth__eyebrow"><i class="las la-star"></i> Welcome back</span>
+                <h2 class="auth__aside-title">Your next lesson is waiting.</h2>
+                <ul class="auth__points">
+                    <li class="auth__point"><i class="las la-check"></i> Continue where you stopped</li>
+                    <li class="auth__point"><i class="las la-check"></i> See your mock test scores</li>
+                    <li class="auth__point"><i class="las la-check"></i> Join today's live class</li>
+                </ul>
+
+                <div class="auth__glass">
+                    <div class="auth__glass-item">
+                        <strong class="auth__glass-value">60+</strong>
+                        <span class="auth__glass-label">Video lessons</span>
+                    </div>
+                    <div class="auth__glass-item">
+                        <strong class="auth__glass-value">40h</strong>
+                        <span class="auth__glass-label">Live classes</span>
+                    </div>
+                    <div class="auth__glass-item">
+                        <strong class="auth__glass-value">20</strong>
+                        <span class="auth__glass-label">Mock tests</span>
+                    </div>
+                </div>
+
+                <div class="auth__live">
+                    <span class="auth__live-dot"></span>
+                    <span class="auth__live-text"><strong>Live classes</strong> run every week. Log in to see today's schedule.</span>
+                </div>
+            </div>
+
+            <p class="auth__aside-foot">&copy; 2026 Fast Track International</p>
+        </div>
+
+        <div class="auth__main">
+            <span class="auth__blob auth__blob--one"></span>
+            <span class="auth__blob auth__blob--two"></span>
+            <div class="auth__box">
+                <div class="auth__top">
+                    <a href="index.html" class="auth__back"><i class="las la-arrow-left"></i> Back to home</a>
+                    <a href="index.html" class="auth__mobile-logo"><img src="assets/images/logo/logo.png"
+                            alt="Fast Track International home"></a>
+                </div>
+
+                <div class="auth__head">
+                    <span class="auth__icon"><i class="las la-user-circle"></i></span>
+                    <h1 class="auth__title">Welcome back</h1>
+                    <p class="auth__desc">Log in to continue your IELTS preparation.</p>
+                </div>
+
+                <nav class="auth__tabs" aria-label="Account">
+                    <a class="auth__tab active" href="login.html" aria-current="page">Log in</a>
+                    <a class="auth__tab" href="register.html">Sign up free</a>
+                </nav>
+
+                <form class="auth__form" action="dashboard.html" method="get">
+                    <div class="form-group">
+                        <label class="form-label" for="lg-email">Email</label>
+                        <div class="auth__input">
+                            <i class="las la-envelope auth__input-icon"></i>
+                            <input class="form-control" id="lg-email" type="email" placeholder="you@example.com"
+                                autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="auth__label-row">
+                            <label class="form-label" for="lg-pass">Password</label>
+                            <a class="auth__link auth__link--small" href="contact.html">Forgot password?</a>
+                        </div>
+                        <div class="auth__input password__field">
+                            <i class="las la-lock auth__input-icon"></i>
+                            <input class="form-control" id="lg-pass" type="password" placeholder="Your password"
+                                autocomplete="current-password" required>
+                            <button type="button" class="password-show-hide" aria-label="Show password">
+                                <i class="las la-eye open-eye-icon"></i>
+                                <i class="las la-eye-slash close-eye-icon"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <label class="auth__check">
+                        <input class="form-check-input" type="checkbox" checked> Keep me logged in
+                    </label>
+                    <button type="submit" class="btn btn--base w-100 auth__submit">Log in <i
+                            class="las la-arrow-right"></i></button>
+                </form>
+
+                <div class="auth__divider"><span>Need help?</span></div>
+
+                <a href="contact.html" class="auth__help">
+                    <span class="auth__help-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                    <span class="auth__help-text">
+                        <strong>Talk to an advisor</strong>
+                        <span>Trouble logging in? We usually reply within 2 hours.</span>
+                    </span>
+                    <i class="las la-arrow-right auth__help-arrow"></i>
+                </a>
+            </div>
+
+            <p class="auth__secure"><i class="las la-shield-alt"></i> Your details are private and never shared.</p>
+        </div>
+    </section>
+</main>
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

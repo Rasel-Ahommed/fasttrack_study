@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<main>
+    <section class="auth">
+        <div class="auth__aside">
+            <a href="index.html" class="auth__logo"><img class="auth__logo-img" src="assets/images/logo/logo.png"
+                    alt="Fast Track International home"></a>
+            <div class="auth__aside-body">
+                <h2 class="auth__aside-title">Start with a free level test. Pay only when you are ready.</h2>
+                <ul class="auth__points">
+                    <li class="auth__point"><i class="las la-check"></i> Free 30 minute level test</li>
+                    <li class="auth__point"><i class="las la-check"></i> Personal study plan</li>
+                    <li class="auth__point"><i class="las la-check"></i> 2 free lessons for every skill</li>
+                </ul>
+            </div>
+            <p class="auth__aside-foot">&copy; 2026 Fast Track International</p>
+        </div>
+
+        <div class="auth__main">
+            <div class="auth__box">
+                <a href="index.html" class="auth__back"><i class="las la-arrow-left"></i> Back to home</a>
+                <h1 class="auth__title">Create your account</h1>
+                <p class="auth__desc">Already a student? <a class="auth__link" href="login.html">Log in</a></p>
+
+                <form class="auth__form" action="dashboard.html" method="get">
+                    <div class="form-group">
+                        <label class="form-label" for="rg-name">Full name</label>
+                        <input class="form-control" id="rg-name" type="text" placeholder="Your name" required>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label class="form-label" for="rg-email">Email</label>
+                                <input class="form-control" id="rg-email" type="email" placeholder="you@example.com"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label class="form-label" for="rg-phone">Phone</label>
+                                <input class="form-control" id="rg-phone" type="tel" placeholder="+880" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <span class="form-label d-block">IELTS track</span>
+                        <div class="auth__choice">
+                            <label class="auth__option">
+                                <input class="auth__option-input" type="radio" name="track" value="academic" checked>
+                                <span class="auth__option-box">
+                                    <span class="auth__option-title">Academic</span>
+                                    <span class="auth__option-text">For university study</span>
+                                </span>
+                            </label>
+                            <label class="auth__option">
+                                <input class="auth__option-input" type="radio" name="track" value="general">
+                                <span class="auth__option-box">
+                                    <span class="auth__option-title">General Training</span>
+                                    <span class="auth__option-text">For work or migration</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="rg-plan">Plan</label>
+                        <select class="form-select select2" id="rg-plan" name="plan" data-plan-select>
+                            <option value="free">Free level test only</option>
+                            <option value="self-study">Self-Study &middot; &#2547;3,500</option>
+                            <option value="complete">Complete IELTS &middot; &#2547;6,000</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="rg-pass">Password</label>
+                        <div class="password__field">
+                            <input class="form-control" id="rg-pass" type="password" placeholder="At least 8 characters"
+                                minlength="8" required>
+                            <button type="button" class="password-show-hide" aria-label="Show password">
+                                <i class="las la-eye open-eye-icon"></i>
+                                <i class="las la-eye-slash close-eye-icon"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <label class="auth__check">
+                        <input class="form-check-input" type="checkbox" required> I agree to the terms and privacy
+                        policy
+                    </label>
+                    <button type="submit" class="btn btn--base w-100">Create account</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

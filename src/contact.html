@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<!--==========================  Offcanvas Section Start  ==========================-->
+<div class="offcanvas__area">
+    <div class="offcanvas__topbar">
+        <a href="index.html" class="offcanvas__logo"><img class="offcanvas__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+        <span class="menu__close" role="button" aria-label="Close menu"><i class="las la-times"></i></span>
+    </div>
+    <div class="offcanvas__main">
+        <nav class="offcanvas__menu" aria-label="Mobile menu">
+            <ul class="offcanvas__menu-list">
+                <li><a class="offcanvas__menu-link" href="index.html">Home</a></li>
+                <li><a class="offcanvas__menu-link" href="ielts-course.html">IELTS Course</a></li>
+                <li><a class="offcanvas__menu-link" href="pte.html">AI PTE <span class="badge badge--base">Soon</span></a></li>
+                <li><a class="offcanvas__menu-link" href="tools.html">Free Tools</a></li>
+                <li><a class="offcanvas__menu-link" href="blog.html">Blog</a></li>
+                <li><a class="offcanvas__menu-link" href="about.html">About</a></li>
+                <li><a class="offcanvas__menu-link" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas__actions">
+            <a href="register.html" class="btn btn--base w-100">Enroll now</a>
+            <a href="login.html" class="btn btn-outline--base w-100">Log in</a>
+        </div>
+    </div>
+</div>
+<!--==========================  Offcanvas Section End  ==========================-->
+
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header__area">
+    <div class="container">
+        <div class="header__main">
+            <div class="header__logo">
+                <a href="index.html"><img class="header__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+            </div>
+
+            <nav class="header__menu" aria-label="Main menu">
+                <ul class="header__menu-list">
+                    <li class="header__menu-item"><a class="header__menu-link" href="index.html">Home</a></li>
+                    <li class="header__menu-item header__menu-item--sub">
+                        <a class="header__menu-link" href="ielts-course.html">Courses <i
+                                class="las la-angle-down"></i></a>
+                        <ul class="header__submenu">
+                            <li>
+                                <a class="header__submenu-link" href="ielts-course.html">
+                                    <span class="header__submenu-icon"><i class="las la-book-open"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">IELTS Course</span>
+                                        <span class="header__submenu-text">Academic and General Training</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="header__submenu-link" href="pte.html">
+                                    <span class="header__submenu-icon"><i class="las la-robot"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">AI PTE <span
+                                                class="badge badge--base">Soon</span></span>
+                                        <span class="header__submenu-text">AI scoring and mock tests</span>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="tools.html">Free Tools</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="blog.html">Blog</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="about.html">About</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__widgets">
+                <a href="login.html" class="header__login-link"><i class="las la-user"></i> Log in</a>
+                <a href="register.html" class="btn btn--base">Enroll now</a>
+            </div>
+            <span class="menu__open" role="button" aria-label="Open menu"><i class="las la-bars"></i></span>
+        </div>
+    </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+
+<main>
+
+    <!-- ==================== Page Header Start Here ==================== -->
+<section class="page-header">
+    <div class="container">
+        <nav class="page-header__crumbs" aria-label="Breadcrumb">
+            <a href="index.html" class="page-header__crumb-link">Home</a>
+            <i class="las la-angle-right"></i>
+            <span class="page-header__crumb-current">Contact</span>
+        </nav>
+        <h1 class="page-header__title">Talk to our team</h1>
+        <p class="page-header__desc">Not sure which plan is right for you? Send us a message. We usually reply within 2 hours.</p>
+    </div>
+</section>
+<!-- ==================== Page Header End Here ==================== -->
+
+
+    <section class="contact py-120">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-5">
+                    <div class="contact__channels">
+                        <a class="contact-channel" href="https://wa.me/" target="_blank" rel="noopener">
+                            <span class="contact-channel__icon"><i class="fa-brands fa-whatsapp"></i></span>
+                            <span class="contact-channel__body">
+                                <span class="contact-channel__title">WhatsApp</span>
+                                <span class="contact-channel__text">Fastest reply. Chat with an advisor.</span>
+                            </span>
+                            <i class="contact-channel__arrow las la-arrow-right"></i>
+                        </a>
+                        <a class="contact-channel" href="tel:+8801000000000">
+                            <span class="contact-channel__icon"><i class="las la-phone"></i></span>
+                            <span class="contact-channel__body">
+                                <span class="contact-channel__title">+880 1XXX-XXXXXX</span>
+                                <span class="contact-channel__text">Sat to Thu, 10 AM to 8 PM</span>
+                            </span>
+                            <i class="contact-channel__arrow las la-arrow-right"></i>
+                        </a>
+                        <a class="contact-channel" href="mailto:email@your-domain.com">
+                            <span class="contact-channel__icon"><i class="las la-envelope"></i></span>
+                            <span class="contact-channel__body">
+                                <span class="contact-channel__title">email@your-domain.com</span>
+                                <span class="contact-channel__text">For payments and documents</span>
+                            </span>
+                            <i class="contact-channel__arrow las la-arrow-right"></i>
+                        </a>
+                        <div class="contact-channel contact-channel--static">
+                            <span class="contact-channel__icon"><i class="las la-map-marker"></i></span>
+                            <span class="contact-channel__body">
+                                <span class="contact-channel__title">Office</span>
+                                <span class="contact-channel__text">Office address, add here</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <form class="form-card" action="#" data-demo-form
+                        data-success="Thanks for your message! An advisor will contact you soon.">
+                        <h2 class="form-card__title">Send a message</h2>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label" for="ct-name">Full name</label>
+                                    <input class="form-control" id="ct-name" type="text" placeholder="Your name"
+                                        required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label" for="ct-phone">Phone or WhatsApp</label>
+                                    <input class="form-control" id="ct-phone" type="tel" placeholder="+880"
+                                        required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label" for="ct-email">Email</label>
+                                    <input class="form-control" id="ct-email" type="email"
+                                        placeholder="you@example.com" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label" for="ct-topic">Topic</label>
+                                    <select class="form-select select2" id="ct-topic">
+                                        <option>Choosing a plan</option>
+                                        <option>Payment</option>
+                                        <option>Technical help</option>
+                                        <option>AI PTE waitlist</option>
+                                        <option>Something else</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label class="form-label" for="ct-msg">Message</label>
+                                    <textarea class="form-control" id="ct-msg" rows="5"
+                                        placeholder="Tell us your target band and test date" required></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-card__foot">
+                            <button type="submit" class="btn btn--base">Send message <i
+                                    class="las la-paper-plane"></i></button>
+                            <span class="form-card__hint">We reply within 2 hours on working days.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--========================== FAQ Section Start ==========================-->
+<section class="faq py-120" id="faq">
+    <div class="container">
+        <div class="row gy-5">
+            <div class="col-lg-4">
+                <div class="section__heading section__heading--left mb-4">
+                    <span class="section__heading-subtitle">FAQ</span>
+                    <h2 class="section__heading-title">Questions students often ask</h2>
+                    <p class="section__heading-desc">Can't find your answer? Our team replies within a few hours.</p>
+                </div>
+                <div class="faq__help">
+                    <span class="faq__help-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                    <div>
+                        <span class="faq__help-title">Chat with an advisor</span>
+                        <a class="faq__help-link" href="https://wa.me/" target="_blank" rel="noopener">Open WhatsApp <i
+                                class="las la-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7 offset-lg-1">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">Is the course for
+                                Academic or General Training?</button>
+                        </h3>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Both. Listening and Speaking are the same for both tests. For
+                                Reading and Writing, you choose your track when you sign up and get the right lessons
+                                and mock tests.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">How long does it take
+                                to improve my band score?</button>
+                        </h3>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Most students gain 0.5 to 1.0 band in 6 to 10 weeks with about
+                                one hour of study per day. Your free level test gives you a personal time plan.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">What if I miss a live
+                                class?</button>
+                        </h3>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Every live class is recorded. You can watch it later in your
+                                student dashboard at any time during your access period.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Are the mock tests like
+                                the real computer test?</button>
+                        </h3>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Yes. Our mock tests use the same layout, timing and question
+                                types as IELTS on computer, so test day feels familiar.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">How do I pay?</button>
+                        </h3>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">You can pay with bKash, Nagad, bank transfer or card. You get
+                                access to your dashboard right after payment.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== FAQ Section End ==========================-->
+
+
+</main>
+<!--==========================  Footer Section Start  ==========================-->
+<footer class="footer">
+  <div class="container">
+    <!-- Newsletter -->
+    <div class="row footer__top align-items-center">
+      <div class="col-lg-6">
+        <h2 class="footer__heading">Get study tips and course offers by email.</h2>
+        <p class="footer__subtext">One short email per week. Unsubscribe any time.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="footer__form" action="#" data-demo-form data-success="Thanks! Please check your inbox to confirm.">
+          <input type="email" class="form-control footer__form-input" placeholder="Your email address"
+            aria-label="Your email address" required>
+          <button type="submit" class="btn btn--base footer__form-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="row footer__main">
+      <div class="col-lg-4">
+        <div class="footer__about">
+          <a class="footer__logo" href="index.html">
+            <img class="footer__logo-image" src="assets/images/logo/logo.png" alt="Fast Track International home">
+          </a>
+          <p class="footer__desc">Online IELTS preparation for students who want to study, work or live abroad. Our
+            AI-powered PTE platform is coming soon.</p>
+          <ul class="social__icon dark__social footer__social">
+            <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+            <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Courses</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="ielts-course.html">IELTS Course</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="pte.html">AI PTE (soon)</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="index.html#pricing">Pricing</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="tools.html">Free Tools</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Company</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="about.html">About us</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="blog.html">Blog</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="contact.html">Contact</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="login.html">Student portal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-4">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Contact</h3>
+          <ul class="footer__group-list">
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-map-marker"></i></span>
+              <span class="footer__contact-text">Office address, add here</span>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-phone"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="tel:+8801000000000">+880 1XXX-XXXXXX</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-envelope"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="mailto:email@your-domain.com">email@your-domain.com</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-clock"></i></span>
+              <span class="footer__contact-text">Sat to Thu, 10 AM to 8 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer__bottom">
+      <p class="footer__copyright">&copy; 2026 Fast Track International. All rights reserved.</p>
+      <p class="footer__tagline">IELTS and PTE online learning</p>
+    </div>
+  </div>
+</footer>
+<!--==========================  Footer Section End  ==========================-->
+
+<!--==========================  Sticky Offer Tab Start  ==========================-->
+<aside class="promo-tab" data-promo aria-label="Limited offer">
+  <button type="button" class="promo-tab__toggle" data-promo-toggle aria-expanded="false" aria-controls="promoPanel">
+    <i class="promo-tab__icon las la-gift"></i>
+    <span class="promo-tab__value">70%</span>
+    <span class="promo-tab__label">OFF</span>
+  </button>
+
+  <div class="promo-tab__panel" id="promoPanel">
+    <button type="button" class="promo-tab__close" data-promo-close aria-label="Close offer"><i
+        class="las la-times"></i></button>
+    <span class="promo-tab__eyebrow">Limited time offer</span>
+    <h3 class="promo-tab__title">Complete IELTS Course</h3>
+    <div class="promo-tab__price">
+      <span class="promo-tab__amount">&#2547;6,000</span>
+      <span class="promo-tab__old">&#2547;20,000</span>
+    </div>
+    <span class="promo-tab__ends">Offer ends in</span>
+    <!-- Set the offer end date here -->
+    <div class="promo-tab__timer" data-countdown="2026-12-31T23:59:59+06:00">
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-days>00</span>Days</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-hours>00</span>Hrs</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-minutes>00</span>Min</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-seconds>00</span>Sec</span>
+    </div>
+    <a href="register.html?plan=complete" class="btn btn--base w-100">Claim 70% off <i
+        class="las la-arrow-right"></i></a>
+  </div>
+</aside>
+<!--==========================  Sticky Offer Tab End  ==========================-->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

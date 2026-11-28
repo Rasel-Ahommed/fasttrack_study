@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<!--==========================  Offcanvas Section Start  ==========================-->
+<div class="offcanvas__area">
+    <div class="offcanvas__topbar">
+        <a href="index.html" class="offcanvas__logo"><img class="offcanvas__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+        <span class="menu__close" role="button" aria-label="Close menu"><i class="las la-times"></i></span>
+    </div>
+    <div class="offcanvas__main">
+        <nav class="offcanvas__menu" aria-label="Mobile menu">
+            <ul class="offcanvas__menu-list">
+                <li><a class="offcanvas__menu-link" href="index.html">Home</a></li>
+                <li><a class="offcanvas__menu-link" href="ielts-course.html">IELTS Course</a></li>
+                <li><a class="offcanvas__menu-link" href="pte.html">AI PTE <span class="badge badge--base">Soon</span></a></li>
+                <li><a class="offcanvas__menu-link" href="tools.html">Free Tools</a></li>
+                <li><a class="offcanvas__menu-link" href="blog.html">Blog</a></li>
+                <li><a class="offcanvas__menu-link" href="about.html">About</a></li>
+                <li><a class="offcanvas__menu-link" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas__actions">
+            <a href="register.html" class="btn btn--base w-100">Enroll now</a>
+            <a href="login.html" class="btn btn-outline--base w-100">Log in</a>
+        </div>
+    </div>
+</div>
+<!--==========================  Offcanvas Section End  ==========================-->
+
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header__area">
+    <div class="container">
+        <div class="header__main">
+            <div class="header__logo">
+                <a href="index.html"><img class="header__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+            </div>
+
+            <nav class="header__menu" aria-label="Main menu">
+                <ul class="header__menu-list">
+                    <li class="header__menu-item"><a class="header__menu-link" href="index.html">Home</a></li>
+                    <li class="header__menu-item header__menu-item--sub">
+                        <a class="header__menu-link" href="ielts-course.html">Courses <i
+                                class="las la-angle-down"></i></a>
+                        <ul class="header__submenu">
+                            <li>
+                                <a class="header__submenu-link" href="ielts-course.html">
+                                    <span class="header__submenu-icon"><i class="las la-book-open"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">IELTS Course</span>
+                                        <span class="header__submenu-text">Academic and General Training</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="header__submenu-link" href="pte.html">
+                                    <span class="header__submenu-icon"><i class="las la-robot"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">AI PTE <span
+                                                class="badge badge--base">Soon</span></span>
+                                        <span class="header__submenu-text">AI scoring and mock tests</span>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="tools.html">Free Tools</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="blog.html">Blog</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="about.html">About</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__widgets">
+                <a href="login.html" class="header__login-link"><i class="las la-user"></i> Log in</a>
+                <a href="register.html" class="btn btn--base">Enroll now</a>
+            </div>
+            <span class="menu__open" role="button" aria-label="Open menu"><i class="las la-bars"></i></span>
+        </div>
+    </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+
+<main>
+
+    <!--========================== Banner Section Start ==========================-->
+<section class="banner" id="home">
+    <span class="banner__shape banner__shape--left-light" aria-hidden="true"></span>
+    <span class="banner__shape banner__shape--left" aria-hidden="true"></span>
+
+    <div class="container">
+        <div class="row align-items-end banner__row">
+            <div class="col-lg-6">
+                <div class="banner__content">
+                    <span class="banner__subtitle" data-banner-reveal>Your Dream, Our Mission</span>
+
+                    <h1 class="banner__title" data-banner-reveal>
+                        <span class="banner__title-highlight">IELTS</span> Preparation
+                        Made <span class="banner__title-highlight">Simple</span>
+                    </h1>
+
+                    <p class="banner__desc" data-banner-reveal>Expert guidance, practical practice and proven
+                        strategies to help you achieve your desired band score.</p>
+
+                    <ul class="banner__skills" data-banner-reveal>
+                        <li class="banner__skill">
+                            <i class="banner__skill-icon las la-headphones"></i>
+                            <span class="banner__skill-text">Listening Training</span>
+                        </li>
+                        <li class="banner__skill">
+                            <i class="banner__skill-icon las la-book-open"></i>
+                            <span class="banner__skill-text">Reading Practice</span>
+                        </li>
+                        <li class="banner__skill">
+                            <i class="banner__skill-icon las la-pen"></i>
+                            <span class="banner__skill-text">Writing Guidance</span>
+                        </li>
+                        <li class="banner__skill">
+                            <i class="banner__skill-icon las la-microphone"></i>
+                            <span class="banner__skill-text">Speaking Practice</span>
+                        </li>
+                    </ul>
+
+                    <div class="banner__buttons" data-banner-reveal>
+                        <a href="https://wa.me/" class="btn btn--base btn--lg banner__btn">Enroll Now
+                            <span class="banner__btn-icon"><i class="las la-arrow-right"></i></span>
+                        </a>
+                        <!-- Replace VIDEO_ID with the real demo video -->
+                        <a href="https://www.youtube.com/watch?v=VIDEO_ID"
+                            class="btn btn--lg banner__btn-outline promo__video__play">
+                            <i class="fa-solid fa-play"></i> Watch Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="banner__thumb" data-banner-thumb>
+                    <!-- background continues from the image to the right edge of the screen -->
+                    <span class="banner__thumb-ext" aria-hidden="true"></span>
+                    <span class="banner__thumb-slant banner__thumb-slant--light" aria-hidden="true"></span>
+                    <span class="banner__thumb-slant banner__thumb-slant--dark" aria-hidden="true"></span>
+                    <img class="banner__thumb-img" src="assets/images/thumbs/banner-student.png"
+                        alt="Smiling student holding an IELTS book in front of London landmarks">
+
+                    <div class="banner__score">
+                        <span class="banner__score-text">Get Your Desired Band Score</span>
+                        <span class="banner__score-number">7.0+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="banner__features">
+        <div class="container">
+            <ul class="banner__feature-list">
+                <li class="banner__feature"><i class="banner__feature-icon las la-trophy"></i> Proven Results</li>
+                <li class="banner__feature"><i class="banner__feature-icon las la-users"></i> Expert Trainers</li>
+                <li class="banner__feature"><i class="banner__feature-icon las la-laptop"></i> Flexible Learning
+                </li>
+                <li class="banner__feature"><i class="banner__feature-icon las la-headset"></i> 24/7 Support</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!--========================== Banner Section End ==========================-->
+
+    <!--========================== Stats Section Start ==========================-->
+<section class="stats">
+    <div class="container">
+        <div class="stats__grid">
+            <div class="stats__item" data-reveal>
+                <span class="stats__number">60+</span>
+                <span class="stats__label">Video lessons for all four skills</span>
+            </div>
+            <div class="stats__item" data-reveal>
+                <span class="stats__number">40h</span>
+                <span class="stats__label">Live classes with real teachers</span>
+            </div>
+            <div class="stats__item" data-reveal>
+                <span class="stats__number">20</span>
+                <span class="stats__label">Full mock tests in the real format</span>
+            </div>
+            <div class="stats__item" data-reveal>
+                <span class="stats__number">24/7</span>
+                <span class="stats__label">Support when you are stuck</span>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Stats Section End ==========================-->
+
+    <!--========================== Exams Section Start ==========================-->
+<section class="exams py-120" id="exams">
+    <div class="container">
+        <div class="section__heading section__heading--split">
+            <div>
+                <span class="section__heading-subtitle">Choose your exam</span>
+                <h2 class="section__heading-title mb-0">IELTS or PTE? Pick the test<br class="d-none d-lg-block"> that
+                    fits your plan.</h2>
+            </div>
+            <p class="section__heading-desc">Both tests are accepted by universities and visa offices around the
+                world. Compare them side by side, then start with the one you need.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <article class="exam-card" data-reveal>
+                    <div class="exam-card__head">
+                        <div>
+                            <span class="exam-card__tag exam-card__tag--live"><span class="exam-card__dot"></span>
+                                Open for enrollment</span>
+                            <h3 class="exam-card__title">IELTS</h3>
+                            <p class="exam-card__desc">International English Language Testing System</p>
+                        </div>
+                        <span class="exam-card__icon"><i class="las la-book-open"></i></span>
+                    </div>
+                    <dl class="exam-card__specs">
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Test type</dt>
+                            <dd class="exam-card__value">Paper or computer</dd>
+                        </div>
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Sections</dt>
+                            <dd class="exam-card__value">Listening, Reading, Writing, Speaking</dd>
+                        </div>
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Score</dt>
+                            <dd class="exam-card__value">Band 0 to 9</dd>
+                        </div>
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Results</dt>
+                            <dd class="exam-card__value">3 to 13 days</dd>
+                        </div>
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Our course</dt>
+                            <dd class="exam-card__value">Live classes + 20 mock tests</dd>
+                        </div>
+                    </dl>
+                    <div class="exam-card__foot">
+                        <a href="ielts-course.html" class="btn btn--base">View IELTS course <i
+                                class="las la-arrow-right"></i></a>
+                        <span class="exam-card__price">From <strong class="exam-card__price-value">&#2547;3,500</strong></span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-6">
+                <article class="exam-card exam-card--dark" data-reveal>
+                    <div class="exam-card__head">
+                        <div>
+                            <span class="exam-card__tag"><span class="exam-card__dot"></span> Coming soon</span>
+                            <h3 class="exam-card__title">PTE Academic</h3>
+                            <p class="exam-card__desc">Pearson Test of English, fully on computer</p>
+                        </div>
+                        <span class="exam-card__icon"><i class="las la-robot"></i></span>
+                    </div>
+                    <dl class="exam-card__specs">
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Test type</dt>
+                            <dd class="exam-card__value">Computer only</dd>
+                        </div>
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Sections</dt>
+                            <dd class="exam-card__value">Speaking and Writing, Reading, Listening</dd>
+                        </div>
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Score</dt>
+                            <dd class="exam-card__value">10 to 90</dd>
+                        </div>
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Results</dt>
+                            <dd class="exam-card__value">Usually in 2 days</dd>
+                        </div>
+                        <div class="exam-card__row">
+                            <dt class="exam-card__key">Our platform</dt>
+                            <dd class="exam-card__value">AI scoring + timed mock tests</dd>
+                        </div>
+                    </dl>
+                    <div class="exam-card__foot">
+                        <a href="pte.html" class="btn exam-card__btn">Join the waitlist <i
+                                class="las la-arrow-right"></i></a>
+                        <span class="exam-card__price">Early access is free</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Exams Section End ==========================-->
+
+    <!--========================== Curriculum Section Start ==========================-->
+<section class="curriculum py-120" id="curriculum">
+    <div class="container">
+        <div class="section__heading section__heading--split">
+            <div>
+                <span class="section__heading-subtitle">What you will learn</span>
+                <h2 class="section__heading-title mb-0">One course. Four skills.<br class="d-none d-lg-block"> A clear
+                    plan for each.</h2>
+            </div>
+            <p class="section__heading-desc">Every module has short video lessons, live practice and a mock test at
+                the end. Pick a skill to see what is inside.</p>
+        </div>
+
+        <div class="curriculum__wrap">
+            <div class="curriculum__tabs nav" role="tablist" aria-label="IELTS skills">
+                <button class="curriculum__tab nav-link active" data-bs-toggle="tab" data-bs-target="#cur-listening"
+                    type="button" role="tab" aria-controls="cur-listening" aria-selected="true">
+                    <span class="curriculum__tab-icon"><i class="las la-headphones"></i></span>
+                    <span class="curriculum__tab-text">
+                        <span class="curriculum__tab-title">Listening</span>
+                        <span class="curriculum__tab-meta">14 lessons &middot; 30 min test</span>
+                    </span>
+                    <i class="curriculum__tab-arrow las la-angle-right"></i>
+                </button>
+                <button class="curriculum__tab nav-link" data-bs-toggle="tab" data-bs-target="#cur-reading"
+                    type="button" role="tab" aria-controls="cur-reading" aria-selected="false">
+                    <span class="curriculum__tab-icon"><i class="las la-book-open"></i></span>
+                    <span class="curriculum__tab-text">
+                        <span class="curriculum__tab-title">Reading</span>
+                        <span class="curriculum__tab-meta">15 lessons &middot; 60 min test</span>
+                    </span>
+                    <i class="curriculum__tab-arrow las la-angle-right"></i>
+                </button>
+                <button class="curriculum__tab nav-link" data-bs-toggle="tab" data-bs-target="#cur-writing"
+                    type="button" role="tab" aria-controls="cur-writing" aria-selected="false">
+                    <span class="curriculum__tab-icon"><i class="las la-pen"></i></span>
+                    <span class="curriculum__tab-text">
+                        <span class="curriculum__tab-title">Writing</span>
+                        <span class="curriculum__tab-meta">16 lessons &middot; 60 min test</span>
+                    </span>
+                    <i class="curriculum__tab-arrow las la-angle-right"></i>
+                </button>
+                <button class="curriculum__tab nav-link" data-bs-toggle="tab" data-bs-target="#cur-speaking"
+                    type="button" role="tab" aria-controls="cur-speaking" aria-selected="false">
+                    <span class="curriculum__tab-icon"><i class="las la-microphone"></i></span>
+                    <span class="curriculum__tab-text">
+                        <span class="curriculum__tab-title">Speaking</span>
+                        <span class="curriculum__tab-meta">15 lessons &middot; 11 to 14 min test</span>
+                    </span>
+                    <i class="curriculum__tab-arrow las la-angle-right"></i>
+                </button>
+            </div>
+
+            <div class="curriculum__panels tab-content">
+                <!-- Listening -->
+                <div class="tab-pane fade show active" id="cur-listening" role="tabpanel">
+                    <div class="curriculum__panel">
+                        <div class="curriculum__intro">
+                            <h3 class="curriculum__title">Listening module</h3>
+                            <p class="curriculum__desc">Learn to follow fast, natural speech and catch the answer the
+                                first time. You will practice with the same question types used in the real test.</p>
+                        </div>
+                        <ol class="curriculum__list">
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">01</span><span
+                                    class="curriculum__lesson-name">How the Listening test works</span><span
+                                    class="curriculum__lesson-time">12 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">02</span><span
+                                    class="curriculum__lesson-name">Forms, notes and tables</span><span
+                                    class="curriculum__lesson-time">18 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">03</span><span
+                                    class="curriculum__lesson-name">Maps and plans</span><span
+                                    class="curriculum__lesson-time">20 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">04</span><span
+                                    class="curriculum__lesson-name">Multiple choice without traps</span><span
+                                    class="curriculum__lesson-time">16 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">05</span><span
+                                    class="curriculum__lesson-name">Full Listening mock test</span><span
+                                    class="curriculum__lesson-time">30 min</span></li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- Reading -->
+                <div class="tab-pane fade" id="cur-reading" role="tabpanel">
+                    <div class="curriculum__panel">
+                        <div class="curriculum__intro">
+                            <h3 class="curriculum__title">Reading module</h3>
+                            <p class="curriculum__desc">Read faster and find answers with less stress. You will learn
+                                simple methods for every question type and how to manage your 60 minutes.</p>
+                        </div>
+                        <ol class="curriculum__list">
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">01</span><span
+                                    class="curriculum__lesson-name">Skimming and scanning</span><span
+                                    class="curriculum__lesson-time">15 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">02</span><span
+                                    class="curriculum__lesson-name">True, False or Not Given</span><span
+                                    class="curriculum__lesson-time">22 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">03</span><span
+                                    class="curriculum__lesson-name">Matching headings</span><span
+                                    class="curriculum__lesson-time">18 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">04</span><span
+                                    class="curriculum__lesson-name">Time plan for three passages</span><span
+                                    class="curriculum__lesson-time">14 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">05</span><span
+                                    class="curriculum__lesson-name">Full Reading mock test</span><span
+                                    class="curriculum__lesson-time">60 min</span></li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- Writing -->
+                <div class="tab-pane fade" id="cur-writing" role="tabpanel">
+                    <div class="curriculum__panel">
+                        <div class="curriculum__intro">
+                            <h3 class="curriculum__title">Writing module</h3>
+                            <p class="curriculum__desc">Write clear answers that match what examiners look for. Every
+                                essay you submit is marked by a teacher with notes on how to improve.</p>
+                        </div>
+                        <ol class="curriculum__list">
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">01</span><span
+                                    class="curriculum__lesson-name">The four marking criteria</span><span
+                                    class="curriculum__lesson-time">14 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">02</span><span
+                                    class="curriculum__lesson-name">Task 1: charts, maps and processes</span><span
+                                    class="curriculum__lesson-time">25 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">03</span><span
+                                    class="curriculum__lesson-name">Task 2: plan an essay in 5 minutes</span><span
+                                    class="curriculum__lesson-time">20 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">04</span><span
+                                    class="curriculum__lesson-name">Grammar that raises your band</span><span
+                                    class="curriculum__lesson-time">18 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">05</span><span
+                                    class="curriculum__lesson-name">Marked essay practice</span><span
+                                    class="curriculum__lesson-time">60 min</span></li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- Speaking -->
+                <div class="tab-pane fade" id="cur-speaking" role="tabpanel">
+                    <div class="curriculum__panel">
+                        <div class="curriculum__intro">
+                            <h3 class="curriculum__title">Speaking module</h3>
+                            <p class="curriculum__desc">Speak with more confidence and less hesitation. You will
+                                practice all three parts with a teacher in live one-on-one sessions.</p>
+                        </div>
+                        <ol class="curriculum__list">
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">01</span><span
+                                    class="curriculum__lesson-name">Part 1: short, natural answers</span><span
+                                    class="curriculum__lesson-time">12 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">02</span><span
+                                    class="curriculum__lesson-name">Part 2: the 2 minute talk</span><span
+                                    class="curriculum__lesson-time">20 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">03</span><span
+                                    class="curriculum__lesson-name">Part 3: give and support opinions</span><span
+                                    class="curriculum__lesson-time">18 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">04</span><span
+                                    class="curriculum__lesson-name">Pronunciation and fluency</span><span
+                                    class="curriculum__lesson-time">16 min</span></li>
+                            <li class="curriculum__lesson"><span class="curriculum__lesson-no">05</span><span
+                                    class="curriculum__lesson-name">Live mock interview</span><span
+                                    class="curriculum__lesson-time">15 min</span></li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="curriculum__foot">
+                    <span class="curriculum__foot-text"><i class="las la-check-circle"></i> Every module ends with a
+                        full mock test and teacher feedback.</span>
+                    <a href="ielts-course.html#syllabus" class="curriculum__foot-link">See full syllabus <i
+                            class="las la-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Curriculum Section End ==========================-->
+
+    <!--========================== Process Section Start ==========================-->
+<section class="process py-120" id="process">
+    <div class="container">
+        <div class="section__heading section__heading--split">
+            <div>
+                <span class="section__heading-subtitle">How it works</span>
+                <h2 class="section__heading-title mb-0">From your first lesson<br class="d-none d-lg-block"> to your
+                    test day.</h2>
+            </div>
+            <a href="register.html" class="btn btn--base">Start with a free level test <i
+                    class="las la-arrow-right"></i></a>
+        </div>
+
+        <ol class="process__grid">
+            <li class="process__step" data-reveal>
+                <span class="process__no">01</span>
+                <span class="process__icon"><i class="las la-clipboard-check"></i></span>
+                <h3 class="process__title">Take a free level test</h3>
+                <p class="process__desc">Find out your current band in about 30 minutes. No payment needed.</p>
+            </li>
+            <li class="process__step" data-reveal>
+                <span class="process__no">02</span>
+                <span class="process__icon"><i class="las la-route"></i></span>
+                <h3 class="process__title">Get your study plan</h3>
+                <p class="process__desc">We show you which skills to work on first and how many weeks you need.</p>
+            </li>
+            <li class="process__step" data-reveal>
+                <span class="process__no">03</span>
+                <span class="process__icon"><i class="las la-chalkboard-teacher"></i></span>
+                <h3 class="process__title">Learn and practice</h3>
+                <p class="process__desc">Join live classes, watch lessons and get feedback on your writing and speaking.
+                </p>
+            </li>
+            <li class="process__step" data-reveal>
+                <span class="process__no">04</span>
+                <span class="process__icon"><i class="las la-award"></i></span>
+                <h3 class="process__title">Take mock tests and book</h3>
+                <p class="process__desc">When your mock scores reach your target, you are ready to book the real test.
+                </p>
+            </li>
+        </ol>
+    </div>
+</section>
+<!--========================== Process Section End ==========================-->
+
+    <!--========================== Pricing Section Start ==========================-->
+<section class="pricing py-120" id="pricing">
+    <div class="container">
+        <div class="section__heading text-center">
+            <span class="section__heading-subtitle">Plans and pricing</span>
+            <h2 class="section__heading-title">Pay once. Learn until you are ready.</h2>
+            <p class="section__heading-desc">No monthly fees and no hidden costs. Every plan gives you 6 months of
+                access.</p>
+        </div>
+
+        <div class="pricing__grid">
+            <!-- Self-study -->
+            <article class="plan" data-reveal>
+                <div class="plan__head">
+                    <h3 class="plan__name">Self-Study</h3>
+                    <p class="plan__desc">For students who like to learn at their own pace.</p>
+                </div>
+                <div class="plan__price">
+                    <span class="plan__amount">&#2547;3,500</span>
+                    <span class="plan__note">one-time</span>
+                </div>
+                <a href="register.html?plan=self-study" class="btn btn-outline--base w-100">Choose Self-Study</a>
+                <ul class="plan__list">
+                    <li class="plan__item"><i class="las la-check"></i> 60+ recorded video lessons</li>
+                    <li class="plan__item"><i class="las la-check"></i> 10 full mock tests</li>
+                    <li class="plan__item"><i class="las la-check"></i> Progress tracking</li>
+                    <li class="plan__item plan__item--off"><i class="las la-times"></i> Live classes</li>
+                    <li class="plan__item plan__item--off"><i class="las la-times"></i> Marked writing feedback</li>
+                    <li class="plan__item plan__item--off"><i class="las la-times"></i> Speaking sessions</li>
+                </ul>
+            </article>
+
+            <!-- Complete (featured) -->
+            <article class="plan plan--featured" data-reveal>
+                <span class="plan__ribbon">Most popular</span>
+                <div class="plan__head">
+                    <h3 class="plan__name">Complete IELTS</h3>
+                    <p class="plan__desc">Everything you need to reach your target band.</p>
+                </div>
+                <div class="plan__price">
+                    <span class="plan__amount">&#2547;6,000</span>
+                    <span class="plan__old">&#2547;20,000</span>
+                    <span class="badge badge--base">70% off</span>
+                </div>
+                <a href="register.html?plan=complete" class="btn btn--base w-100">Choose Complete</a>
+                <ul class="plan__list">
+                    <li class="plan__item"><i class="las la-check"></i> Everything in Self-Study</li>
+                    <li class="plan__item"><i class="las la-check"></i> 40 hours of live classes</li>
+                    <li class="plan__item"><i class="las la-check"></i> 20 full mock tests</li>
+                    <li class="plan__item"><i class="las la-check"></i> 12 marked writing tasks</li>
+                    <li class="plan__item"><i class="las la-check"></i> 4 speaking sessions</li>
+                    <li class="plan__item"><i class="las la-check"></i> Digital certificate</li>
+                </ul>
+            </article>
+
+            <!-- 1-to-1 -->
+            <article class="plan" data-reveal>
+                <div class="plan__head">
+                    <h3 class="plan__name">1-to-1 Coaching</h3>
+                    <p class="plan__desc">Private lessons for a fast, personal result.</p>
+                </div>
+                <div class="plan__price">
+                    <span class="plan__amount">&#2547;12,000</span>
+                    <span class="plan__note">one-time</span>
+                </div>
+                <a href="contact.html" class="btn btn-outline--base w-100">Talk to an advisor</a>
+                <ul class="plan__list">
+                    <li class="plan__item"><i class="las la-check"></i> Everything in Complete</li>
+                    <li class="plan__item"><i class="las la-check"></i> 12 private lessons</li>
+                    <li class="plan__item"><i class="las la-check"></i> Unlimited writing feedback</li>
+                    <li class="plan__item"><i class="las la-check"></i> Weekly speaking practice</li>
+                    <li class="plan__item"><i class="las la-check"></i> Flexible schedule</li>
+                    <li class="plan__item"><i class="las la-check"></i> Test booking help</li>
+                </ul>
+            </article>
+        </div>
+
+        <p class="pricing__note"><i class="las la-shield-alt"></i> Not happy after the first week? Ask for a full
+            refund. No questions asked.</p>
+    </div>
+</section>
+<!--========================== Pricing Section End ==========================-->
+
+    <!--========================== Results Section Start ==========================-->
+<section class="results py-120" id="results">
+    <div class="container">
+        <div class="section__heading section__heading--split">
+            <div>
+                <span class="section__heading-subtitle">Student results</span>
+                <h2 class="section__heading-title mb-0">Real students. Real band scores.</h2>
+            </div>
+            <p class="section__heading-desc">Every score below is from an official IELTS test report, shared with the
+                student's permission.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Summary -->
+            <div class="col-lg-4">
+                <div class="results__summary">
+                    <span class="results__summary-label">Average improvement</span>
+                    <div class="results__summary-gain">+1.0 <span class="results__summary-unit">band</span></div>
+                    <p class="results__summary-text">Across students who finished the Complete IELTS course in 2026.</p>
+
+                    <dl class="results__facts">
+                        <div class="results__fact">
+                            <dt class="results__fact-key">Reached their target</dt>
+                            <dd class="results__fact-value">9 in 10</dd>
+                        </div>
+                        <div class="results__fact">
+                            <dt class="results__fact-key">Average study time</dt>
+                            <dd class="results__fact-value">8 weeks</dd>
+                        </div>
+                        <div class="results__fact">
+                            <dt class="results__fact-key">Mock tests per student</dt>
+                            <dd class="results__fact-value">12</dd>
+                        </div>
+                    </dl>
+
+                    <a href="register.html" class="btn btn--base w-100">Take the free level test <i
+                            class="las la-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Stories -->
+            <div class="col-lg-8">
+                <div class="results__grid">
+                    <article class="result-card" data-reveal>
+                        <div class="result-card__head">
+                            <div class="result-card__score">
+                                <span class="result-card__band result-card__band--from">6.0</span>
+                                <i class="las la-arrow-right"></i>
+                                <span class="result-card__band">7.5</span>
+                            </div>
+                            <span class="result-card__gain">+1.5</span>
+                        </div>
+                        <div class="result-card__track" data-from="6" data-to="7.5" aria-hidden="true">
+                            <span class="result-card__track-start"></span>
+                            <span class="result-card__track-gain"></span>
+                        </div>
+                        <div class="result-card__scale" aria-hidden="true"><span class="result-card__scale-min">Band 4</span><span class="result-card__scale-max">Band 9</span></div>
+                        <p class="result-card__quote">"The marked essays changed everything. I finally understood why
+                            my Writing score was stuck at 6."</p>
+                        <div class="result-card__person">
+                            <img class="result-card__avatar" src="assets/images/students/student-1.jpg" alt="Nusrat Jahan" width="48" height="48" loading="lazy">
+                            <span class="result-card__info">
+                                <span class="result-card__name">Nusrat Jahan</span>
+                                <span class="result-card__goal">Master's in Canada &middot; 8 weeks</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="result-card" data-reveal>
+                        <div class="result-card__head">
+                            <div class="result-card__score">
+                                <span class="result-card__band result-card__band--from">5.5</span>
+                                <i class="las la-arrow-right"></i>
+                                <span class="result-card__band">6.5</span>
+                            </div>
+                            <span class="result-card__gain">+1.0</span>
+                        </div>
+                        <div class="result-card__track" data-from="5.5" data-to="6.5" aria-hidden="true">
+                            <span class="result-card__track-start"></span>
+                            <span class="result-card__track-gain"></span>
+                        </div>
+                        <div class="result-card__scale" aria-hidden="true"><span class="result-card__scale-min">Band 4</span><span class="result-card__scale-max">Band 9</span></div>
+                        <p class="result-card__quote">"Live speaking sessions helped me stop freezing. My teacher told
+                            me exactly what to fix each week."</p>
+                        <div class="result-card__person">
+                            <img class="result-card__avatar" src="assets/images/students/student-2.jpg" alt="Rafiq Hasan" width="48" height="48" loading="lazy">
+                            <span class="result-card__info">
+                                <span class="result-card__name">Rafiq Hasan</span>
+                                <span class="result-card__goal">Work visa, Australia &middot; 10 weeks</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="result-card" data-reveal>
+                        <div class="result-card__head">
+                            <div class="result-card__score">
+                                <span class="result-card__band result-card__band--from">7.0</span>
+                                <i class="las la-arrow-right"></i>
+                                <span class="result-card__band">8.0</span>
+                            </div>
+                            <span class="result-card__gain">+1.0</span>
+                        </div>
+                        <div class="result-card__track" data-from="7.0" data-to="8.0" aria-hidden="true">
+                            <span class="result-card__track-start"></span>
+                            <span class="result-card__track-gain"></span>
+                        </div>
+                        <div class="result-card__scale" aria-hidden="true"><span class="result-card__scale-min">Band 4</span><span class="result-card__scale-max">Band 9</span></div>
+                        <p class="result-card__quote">"The mock tests felt exactly like the real computer test. On exam
+                            day nothing surprised me."</p>
+                        <div class="result-card__person">
+                            <img class="result-card__avatar" src="assets/images/students/student-3.jpg" alt="Tanvir Ahmed" width="48" height="48" loading="lazy">
+                            <span class="result-card__info">
+                                <span class="result-card__name">Tanvir Ahmed</span>
+                                <span class="result-card__goal">University in the UK &middot; 6 weeks</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <article class="result-card" data-reveal>
+                        <div class="result-card__head">
+                            <div class="result-card__score">
+                                <span class="result-card__band result-card__band--from">6.0</span>
+                                <i class="las la-arrow-right"></i>
+                                <span class="result-card__band">7.0</span>
+                            </div>
+                            <span class="result-card__gain">+1.0</span>
+                        </div>
+                        <div class="result-card__track" data-from="6.0" data-to="7.0" aria-hidden="true">
+                            <span class="result-card__track-start"></span>
+                            <span class="result-card__track-gain"></span>
+                        </div>
+                        <div class="result-card__scale" aria-hidden="true"><span class="result-card__scale-min">Band 4</span><span class="result-card__scale-max">Band 9</span></div>
+                        <p class="result-card__quote">"I work full time, so the recorded lessons were perfect. I studied
+                            one hour every night after work."</p>
+                        <div class="result-card__person">
+                            <img class="result-card__avatar" src="assets/images/students/student-4.jpg" alt="Sadia Karim" width="48" height="48" loading="lazy">
+                            <span class="result-card__info">
+                                <span class="result-card__name">Sadia Karim</span>
+                                <span class="result-card__goal">Nursing job in the UK &middot; 12 weeks</span>
+                            </span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Results Section End ==========================-->
+
+    <!--========================== AI Practice Section Start ==========================-->
+<section class="ai-practice py-120" id="ai-practice">
+    <div class="container">
+        <div class="section__heading section__heading--split">
+            <div>
+                <span class="section__heading-subtitle">Our AI practice software</span>
+                <h2 class="section__heading-title mb-0">Practice PTE with AI.<br class="d-none d-lg-block"> Get your
+                    score in seconds.</h2>
+            </div>
+            <p class="section__heading-desc">Our own AI software checks every answer the way the real PTE test does.
+                You practice, the AI scores you, and you see exactly what to fix.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Skill list -->
+            <div class="col-lg-5">
+                <div class="ai-practice__skills nav" role="tablist" aria-label="Practice skills">
+                    <button class="ai-skill nav-link active" data-bs-toggle="tab" data-bs-target="#ai-speaking"
+                        type="button" role="tab" aria-controls="ai-speaking" aria-selected="true">
+                        <span class="ai-skill__icon"><i class="las la-microphone"></i></span>
+                        <span class="ai-skill__body">
+                            <span class="ai-skill__title">Speaking</span>
+                            <span class="ai-skill__text">Speak into your mic. AI checks fluency, pronunciation and
+                                content.</span>
+                        </span>
+                    </button>
+                    <button class="ai-skill nav-link" data-bs-toggle="tab" data-bs-target="#ai-writing" type="button"
+                        role="tab" aria-controls="ai-writing" aria-selected="false">
+                        <span class="ai-skill__icon"><i class="las la-pen"></i></span>
+                        <span class="ai-skill__body">
+                            <span class="ai-skill__title">Writing</span>
+                            <span class="ai-skill__text">Type your essay. AI checks grammar, vocabulary, spelling and
+                                structure.</span>
+                        </span>
+                    </button>
+                    <button class="ai-skill nav-link" data-bs-toggle="tab" data-bs-target="#ai-reading" type="button"
+                        role="tab" aria-controls="ai-reading" aria-selected="false">
+                        <span class="ai-skill__icon"><i class="las la-book-open"></i></span>
+                        <span class="ai-skill__body">
+                            <span class="ai-skill__title">Reading</span>
+                            <span class="ai-skill__text">Answer timed questions. AI marks each task and shows where you
+                                lost points.</span>
+                        </span>
+                    </button>
+                    <button class="ai-skill nav-link" data-bs-toggle="tab" data-bs-target="#ai-listening" type="button"
+                        role="tab" aria-controls="ai-listening" aria-selected="false">
+                        <span class="ai-skill__icon"><i class="las la-headphones"></i></span>
+                        <span class="ai-skill__body">
+                            <span class="ai-skill__title">Listening</span>
+                            <span class="ai-skill__text">Listen and answer. AI checks every word you type, even small
+                                spelling mistakes.</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sample AI report -->
+            <div class="col-lg-7">
+                <div class="ai-report">
+                    <div class="ai-report__bar">
+                        <span class="ai-report__dots" aria-hidden="true"><span class="ai-report__dot"></span><span
+                                class="ai-report__dot"></span><span class="ai-report__dot"></span></span>
+                        <span class="ai-report__app">AI Score Report</span>
+                        <span class="ai-report__live"><span class="ai-report__live-dot"></span> Checked in 3 sec</span>
+                    </div>
+
+                    <div class="tab-content">
+                        <!-- Speaking -->
+                        <div class="tab-pane fade show active" id="ai-speaking" role="tabpanel">
+                            <div class="ai-report__body">
+                                <div class="ai-report__head">
+                                    <div>
+                                        <span class="ai-report__task">Speaking &middot; Read Aloud</span>
+                                        <p class="ai-report__prompt">"Climate change is one of the biggest problems our
+                                            planet faces today..."</p>
+                                    </div>
+                                    <div class="ai-report__score">
+                                        <svg class="ai-report__ring" viewBox="0 0 100 100" aria-hidden="true">
+                                            <circle class="ai-report__ring-track" cx="50" cy="50" r="42"></circle>
+                                            <circle class="ai-report__ring-value" cx="50" cy="50" r="42"
+                                                stroke-dasharray="222.8 263.9"></circle>
+                                        </svg>
+                                        <span class="ai-report__score-num">76</span>
+                                        <span class="ai-report__score-max">of 90</span>
+                                    </div>
+                                </div>
+                                <ul class="ai-report__rows">
+                                    <li class="ai-report__row"><span class="ai-report__label">Content</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="4"
+                                                data-max="5"></span></span><span class="ai-report__value">4 / 5</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Oral fluency</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="4"
+                                                data-max="5"></span></span><span class="ai-report__value">4 / 5</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Pronunciation</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="3"
+                                                data-max="5"></span></span><span class="ai-report__value">3 / 5</span>
+                                    </li>
+                                </ul>
+                                <p class="ai-report__tip"><i class="las la-lightbulb"></i> <span><strong
+                                            class="ai-report__tip-label">AI tip:</strong> You paused 3 times in sentence
+                                        2. Keep a steady pace and do not restart words.</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Writing -->
+                        <div class="tab-pane fade" id="ai-writing" role="tabpanel">
+                            <div class="ai-report__body">
+                                <div class="ai-report__head">
+                                    <div>
+                                        <span class="ai-report__task">Writing &middot; Write Essay</span>
+                                        <p class="ai-report__prompt">"Should governments spend more money on public
+                                            transport than on new roads?"</p>
+                                    </div>
+                                    <div class="ai-report__score">
+                                        <svg class="ai-report__ring" viewBox="0 0 100 100" aria-hidden="true">
+                                            <circle class="ai-report__ring-track" cx="50" cy="50" r="42"></circle>
+                                            <circle class="ai-report__ring-value" cx="50" cy="50" r="42"
+                                                stroke-dasharray="240.4 263.9"></circle>
+                                        </svg>
+                                        <span class="ai-report__score-num">82</span>
+                                        <span class="ai-report__score-max">of 90</span>
+                                    </div>
+                                </div>
+                                <ul class="ai-report__rows">
+                                    <li class="ai-report__row"><span class="ai-report__label">Content</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="3"
+                                                data-max="3"></span></span><span class="ai-report__value">3 / 3</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Grammar</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="2"
+                                                data-max="2"></span></span><span class="ai-report__value">2 / 2</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Vocabulary</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="1"
+                                                data-max="2"></span></span><span class="ai-report__value">1 / 2</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Spelling</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="2"
+                                                data-max="2"></span></span><span class="ai-report__value">2 / 2</span>
+                                    </li>
+                                </ul>
+                                <p class="ai-report__tip"><i class="las la-lightbulb"></i> <span><strong
+                                            class="ai-report__tip-label">AI tip:</strong> Use more topic words. Try
+                                        "reduce traffic" instead of "make roads better".</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Reading -->
+                        <div class="tab-pane fade" id="ai-reading" role="tabpanel">
+                            <div class="ai-report__body">
+                                <div class="ai-report__head">
+                                    <div>
+                                        <span class="ai-report__task">Reading &middot; Full section</span>
+                                        <p class="ai-report__prompt">18 questions in 30 minutes. Finished with 3 minutes
+                                            left.</p>
+                                    </div>
+                                    <div class="ai-report__score">
+                                        <svg class="ai-report__ring" viewBox="0 0 100 100" aria-hidden="true">
+                                            <circle class="ai-report__ring-track" cx="50" cy="50" r="42"></circle>
+                                            <circle class="ai-report__ring-value" cx="50" cy="50" r="42"
+                                                stroke-dasharray="208.2 263.9"></circle>
+                                        </svg>
+                                        <span class="ai-report__score-num">71</span>
+                                        <span class="ai-report__score-max">of 90</span>
+                                    </div>
+                                </div>
+                                <ul class="ai-report__rows">
+                                    <li class="ai-report__row"><span class="ai-report__label">Fill in the blanks</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="8"
+                                                data-max="10"></span></span><span class="ai-report__value">8 / 10</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Reorder paragraphs</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="3"
+                                                data-max="5"></span></span><span class="ai-report__value">3 / 5</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Multiple choice</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="3"
+                                                data-max="3"></span></span><span class="ai-report__value">3 / 3</span>
+                                    </li>
+                                </ul>
+                                <p class="ai-report__tip"><i class="las la-lightbulb"></i> <span><strong
+                                            class="ai-report__tip-label">AI tip:</strong> Reorder Paragraphs cost you the
+                                        most points. Look for the opening sentence first.</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Listening -->
+                        <div class="tab-pane fade" id="ai-listening" role="tabpanel">
+                            <div class="ai-report__body">
+                                <div class="ai-report__head">
+                                    <div>
+                                        <span class="ai-report__task">Listening &middot; Write from Dictation</span>
+                                        <p class="ai-report__prompt">"The library will be closed for repairs during the
+                                            summer break."</p>
+                                    </div>
+                                    <div class="ai-report__score">
+                                        <svg class="ai-report__ring" viewBox="0 0 100 100" aria-hidden="true">
+                                            <circle class="ai-report__ring-track" cx="50" cy="50" r="42"></circle>
+                                            <circle class="ai-report__ring-value" cx="50" cy="50" r="42"
+                                                stroke-dasharray="199.4 263.9"></circle>
+                                        </svg>
+                                        <span class="ai-report__score-num">68</span>
+                                        <span class="ai-report__score-max">of 90</span>
+                                    </div>
+                                </div>
+                                <ul class="ai-report__rows">
+                                    <li class="ai-report__row"><span class="ai-report__label">Correct words</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="11"
+                                                data-max="13"></span></span><span class="ai-report__value">11 / 13</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Spelling</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="12"
+                                                data-max="13"></span></span><span class="ai-report__value">12 / 13</span>
+                                    </li>
+                                    <li class="ai-report__row"><span class="ai-report__label">Word order</span><span
+                                            class="ai-report__track"><span class="ai-report__fill" data-value="9"
+                                                data-max="13"></span></span><span class="ai-report__value">9 / 13</span>
+                                    </li>
+                                </ul>
+                                <p class="ai-report__tip"><i class="las la-lightbulb"></i> <span><strong
+                                            class="ai-report__tip-label">AI tip:</strong> You missed "for repairs".
+                                        Write short notes while you listen, then fill in the sentence.</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How it works -->
+        <ol class="ai-steps">
+            <li class="ai-steps__item">
+                <span class="ai-steps__no">01</span>
+                <div>
+                    <h3 class="ai-steps__title">Pick a task</h3>
+                    <p class="ai-steps__text">Choose any PTE question type or a full mock test.</p>
+                </div>
+            </li>
+            <li class="ai-steps__item">
+                <span class="ai-steps__no">02</span>
+                <div>
+                    <h3 class="ai-steps__title">Answer like the real test</h3>
+                    <p class="ai-steps__text">Speak, type or click on a real test timer.</p>
+                </div>
+            </li>
+            <li class="ai-steps__item">
+                <span class="ai-steps__no">03</span>
+                <div>
+                    <h3 class="ai-steps__title">Get your AI score</h3>
+                    <p class="ai-steps__text">See your score and simple tips in a few seconds.</p>
+                </div>
+            </li>
+            <li class="ai-steps__item ai-steps__item--cta">
+                <a href="pte.html" class="btn btn--base w-100">Explore AI practice <i
+                        class="las la-arrow-right"></i></a>
+            </li>
+        </ol>
+    </div>
+</section>
+<!--========================== AI Practice Section End ==========================-->
+
+    <!--========================== Tool Teaser Section Start ==========================-->
+<section class="tool-teaser py-120">
+    <div class="container">
+        <div class="row gy-5 align-items-center">
+            <div class="col-lg-5">
+                <div class="section__heading section__heading--left mb-0">
+                    <span class="section__heading-subtitle">Free tool</span>
+                    <h2 class="section__heading-title">What is your overall band score?</h2>
+                    <p class="section__heading-desc">Choose your score for each skill. We calculate your overall band
+                        the same way IELTS does.</p>
+                </div>
+                <ul class="tool-teaser__list">
+                    <li class="tool-teaser__item"><i class="las la-calculator"></i> Band score calculator</li>
+                    <li class="tool-teaser__item"><i class="las la-font"></i> Writing word counter</li>
+                    <li class="tool-teaser__item"><i class="las la-stopwatch"></i> Exam timer for every section</li>
+                </ul>
+                <a href="tools.html" class="btn btn-outline--base">Open all free tools <i
+                        class="las la-arrow-right"></i></a>
+            </div>
+
+            <div class="col-lg-6 offset-lg-1">
+                <div class="band-calc" data-band-calc>
+                    <div class="band-calc__head">
+                        <span class="band-calc__title"><i class="las la-calculator"></i> Overall band calculator</span>
+                        <button type="button" class="band-calc__reset" data-band-reset>Reset</button>
+                    </div>
+                    <div class="band-calc__grid">
+                        <label class="band-calc__field">
+                            <span class="band-calc__label">Listening</span>
+                            <select class="form-select select2 band-calc__select" data-band-input></select>
+                        </label>
+                        <label class="band-calc__field">
+                            <span class="band-calc__label">Reading</span>
+                            <select class="form-select select2 band-calc__select" data-band-input></select>
+                        </label>
+                        <label class="band-calc__field">
+                            <span class="band-calc__label">Writing</span>
+                            <select class="form-select select2 band-calc__select" data-band-input></select>
+                        </label>
+                        <label class="band-calc__field">
+                            <span class="band-calc__label">Speaking</span>
+                            <select class="form-select select2 band-calc__select" data-band-input></select>
+                        </label>
+                    </div>
+                    <div class="band-calc__result">
+                        <div>
+                            <span class="band-calc__result-label">Your overall band</span>
+                            <span class="band-calc__result-note" data-band-note>Average of four skills, rounded to the
+                                nearest half band.</span>
+                        </div>
+                        <span class="band-calc__result-value" data-band-output>6.5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Tool Teaser Section End ==========================-->
+
+    <!--========================== FAQ Section Start ==========================-->
+<section class="faq py-120" id="faq">
+    <div class="container">
+        <div class="row gy-5">
+            <div class="col-lg-4">
+                <div class="section__heading section__heading--left mb-4">
+                    <span class="section__heading-subtitle">FAQ</span>
+                    <h2 class="section__heading-title">Questions students often ask</h2>
+                    <p class="section__heading-desc">Can't find your answer? Our team replies within a few hours.</p>
+                </div>
+                <div class="faq__help">
+                    <span class="faq__help-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                    <div>
+                        <span class="faq__help-title">Chat with an advisor</span>
+                        <a class="faq__help-link" href="https://wa.me/" target="_blank" rel="noopener">Open WhatsApp <i
+                                class="las la-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7 offset-lg-1">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">Is the course for
+                                Academic or General Training?</button>
+                        </h3>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Both. Listening and Speaking are the same for both tests. For
+                                Reading and Writing, you choose your track when you sign up and get the right lessons
+                                and mock tests.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">How long does it take
+                                to improve my band score?</button>
+                        </h3>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Most students gain 0.5 to 1.0 band in 6 to 10 weeks with about
+                                one hour of study per day. Your free level test gives you a personal time plan.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">What if I miss a live
+                                class?</button>
+                        </h3>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Every live class is recorded. You can watch it later in your
+                                student dashboard at any time during your access period.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Are the mock tests like
+                                the real computer test?</button>
+                        </h3>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">Yes. Our mock tests use the same layout, timing and question
+                                types as IELTS on computer, so test day feels familiar.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">How do I pay?</button>
+                        </h3>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">You can pay with bKash, Nagad, bank transfer or card. You get
+                                access to your dashboard right after payment.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== FAQ Section End ==========================-->
+
+    <!--========================== Blog (Latest Articles) Section Start ==========================-->
+<section class="latest-posts pt-120" id="blog">
+    <div class="container">
+        <div class="section__heading section__heading--split">
+            <div>
+                <span class="section__heading-subtitle">From the blog</span>
+                <h2 class="section__heading-title mb-0">Tips to help you score higher</h2>
+            </div>
+            <a href="blog.html" class="btn btn-outline--base">View all articles <i class="las la-arrow-right"></i></a>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <article class="post-card" data-reveal>
+                    <a href="blog-details.html" class="post-card__thumb">
+                        <img class="post-card__img fit--img" src="assets/images/thumbs/ielts.jpg"
+                            alt="Student writing IELTS practice answers">
+                    </a>
+                    <div class="post-card__body">
+                        <div class="post-card__meta">
+                            <span class="post-card__cat">Writing</span>
+                            <span class="post-card__date">Nov 18, 2026 &middot; 6 min read</span>
+                        </div>
+                        <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">7 habits that
+                                raise your IELTS Writing score</a></h3>
+                        <a href="blog-details.html" class="post-card__more">Read article <i
+                                class="las la-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="post-card" data-reveal>
+                    <a href="blog-details.html" class="post-card__thumb">
+                        <img class="post-card__img fit--img" src="assets/images/thumbs/au.jpg"
+                            alt="United Kingdom and European Union flags">
+                    </a>
+                    <div class="post-card__body">
+                        <div class="post-card__meta">
+                            <span class="post-card__cat">Study abroad</span>
+                            <span class="post-card__date">Nov 12, 2026 &middot; 5 min read</span>
+                        </div>
+                        <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">UK, Canada or
+                                Australia? The band score each one asks for</a></h3>
+                        <a href="blog-details.html" class="post-card__more">Read article <i
+                                class="las la-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="post-card" data-reveal>
+                    <a href="blog-details.html" class="post-card__thumb">
+                        <img class="post-card__img fit--img" src="assets/images/thumbs/enroll.jpg"
+                            alt="IELTS course open on a laptop">
+                    </a>
+                    <div class="post-card__body">
+                        <div class="post-card__meta">
+                            <span class="post-card__cat">Computer test</span>
+                            <span class="post-card__date">Nov 05, 2026 &middot; 4 min read</span>
+                        </div>
+                        <h3 class="post-card__title"><a class="post-card__link" href="blog-details.html">Taking IELTS on
+                                a computer? What changes on test day</a></h3>
+                        <a href="blog-details.html" class="post-card__more">Read article <i
+                                class="las la-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Blog (Latest Articles) Section End ==========================-->
+
+    <!--========================== CTA Section Start ==========================-->
+<section class="cta">
+    <div class="container">
+        <div class="cta__box">
+            <div class="cta__content">
+                <span class="cta__label">Start today</span>
+                <h2 class="cta__title">Find out your band score in 30 minutes. It's free.</h2>
+                <p class="cta__desc">Take the free level test, get a study plan, and see how fast you can reach your
+                    target.</p>
+            </div>
+            <div class="cta__actions">
+                <a href="register.html" class="btn cta__btn">Take the free test <i class="las la-arrow-right"></i></a>
+                <a href="contact.html" class="btn cta__btn-outline">Talk to an advisor</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== CTA Section End ==========================-->
+
+
+</main>
+<!--==========================  Footer Section Start  ==========================-->
+<footer class="footer">
+  <div class="container">
+    <!-- Newsletter -->
+    <div class="row footer__top align-items-center">
+      <div class="col-lg-6">
+        <h2 class="footer__heading">Get study tips and course offers by email.</h2>
+        <p class="footer__subtext">One short email per week. Unsubscribe any time.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="footer__form" action="#" data-demo-form data-success="Thanks! Please check your inbox to confirm.">
+          <input type="email" class="form-control footer__form-input" placeholder="Your email address"
+            aria-label="Your email address" required>
+          <button type="submit" class="btn btn--base footer__form-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="row footer__main">
+      <div class="col-lg-4">
+        <div class="footer__about">
+          <a class="footer__logo" href="index.html">
+            <img class="footer__logo-image" src="assets/images/logo/logo.png" alt="Fast Track International home">
+          </a>
+          <p class="footer__desc">Online IELTS preparation for students who want to study, work or live abroad. Our
+            AI-powered PTE platform is coming soon.</p>
+          <ul class="social__icon dark__social footer__social">
+            <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+            <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Courses</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="ielts-course.html">IELTS Course</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="pte.html">AI PTE (soon)</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="index.html#pricing">Pricing</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="tools.html">Free Tools</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Company</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="about.html">About us</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="blog.html">Blog</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="contact.html">Contact</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="login.html">Student portal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-4">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Contact</h3>
+          <ul class="footer__group-list">
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-map-marker"></i></span>
+              <span class="footer__contact-text">Office address, add here</span>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-phone"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="tel:+8801000000000">+880 1XXX-XXXXXX</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-envelope"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="mailto:email@your-domain.com">email@your-domain.com</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-clock"></i></span>
+              <span class="footer__contact-text">Sat to Thu, 10 AM to 8 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer__bottom">
+      <p class="footer__copyright">&copy; 2026 Fast Track International. All rights reserved.</p>
+      <p class="footer__tagline">IELTS and PTE online learning</p>
+    </div>
+  </div>
+</footer>
+<!--==========================  Footer Section End  ==========================-->
+
+<!--==========================  Sticky Offer Tab Start  ==========================-->
+<aside class="promo-tab" data-promo aria-label="Limited offer">
+  <button type="button" class="promo-tab__toggle" data-promo-toggle aria-expanded="false" aria-controls="promoPanel">
+    <i class="promo-tab__icon las la-gift"></i>
+    <span class="promo-tab__value">70%</span>
+    <span class="promo-tab__label">OFF</span>
+  </button>
+
+  <div class="promo-tab__panel" id="promoPanel">
+    <button type="button" class="promo-tab__close" data-promo-close aria-label="Close offer"><i
+        class="las la-times"></i></button>
+    <span class="promo-tab__eyebrow">Limited time offer</span>
+    <h3 class="promo-tab__title">Complete IELTS Course</h3>
+    <div class="promo-tab__price">
+      <span class="promo-tab__amount">&#2547;6,000</span>
+      <span class="promo-tab__old">&#2547;20,000</span>
+    </div>
+    <span class="promo-tab__ends">Offer ends in</span>
+    <!-- Set the offer end date here -->
+    <div class="promo-tab__timer" data-countdown="2026-12-31T23:59:59+06:00">
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-days>00</span>Days</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-hours>00</span>Hrs</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-minutes>00</span>Min</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-seconds>00</span>Sec</span>
+    </div>
+    <a href="register.html?plan=complete" class="btn btn--base w-100">Claim 70% off <i
+        class="las la-arrow-right"></i></a>
+  </div>
+</aside>
+<!--==========================  Sticky Offer Tab End  ==========================-->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

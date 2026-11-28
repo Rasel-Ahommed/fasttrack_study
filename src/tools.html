@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<!--==========================  Offcanvas Section Start  ==========================-->
+<div class="offcanvas__area">
+    <div class="offcanvas__topbar">
+        <a href="index.html" class="offcanvas__logo"><img class="offcanvas__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+        <span class="menu__close" role="button" aria-label="Close menu"><i class="las la-times"></i></span>
+    </div>
+    <div class="offcanvas__main">
+        <nav class="offcanvas__menu" aria-label="Mobile menu">
+            <ul class="offcanvas__menu-list">
+                <li><a class="offcanvas__menu-link" href="index.html">Home</a></li>
+                <li><a class="offcanvas__menu-link" href="ielts-course.html">IELTS Course</a></li>
+                <li><a class="offcanvas__menu-link" href="pte.html">AI PTE <span class="badge badge--base">Soon</span></a></li>
+                <li><a class="offcanvas__menu-link" href="tools.html">Free Tools</a></li>
+                <li><a class="offcanvas__menu-link" href="blog.html">Blog</a></li>
+                <li><a class="offcanvas__menu-link" href="about.html">About</a></li>
+                <li><a class="offcanvas__menu-link" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas__actions">
+            <a href="register.html" class="btn btn--base w-100">Enroll now</a>
+            <a href="login.html" class="btn btn-outline--base w-100">Log in</a>
+        </div>
+    </div>
+</div>
+<!--==========================  Offcanvas Section End  ==========================-->
+
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header__area">
+    <div class="container">
+        <div class="header__main">
+            <div class="header__logo">
+                <a href="index.html"><img class="header__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+            </div>
+
+            <nav class="header__menu" aria-label="Main menu">
+                <ul class="header__menu-list">
+                    <li class="header__menu-item"><a class="header__menu-link" href="index.html">Home</a></li>
+                    <li class="header__menu-item header__menu-item--sub">
+                        <a class="header__menu-link" href="ielts-course.html">Courses <i
+                                class="las la-angle-down"></i></a>
+                        <ul class="header__submenu">
+                            <li>
+                                <a class="header__submenu-link" href="ielts-course.html">
+                                    <span class="header__submenu-icon"><i class="las la-book-open"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">IELTS Course</span>
+                                        <span class="header__submenu-text">Academic and General Training</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="header__submenu-link" href="pte.html">
+                                    <span class="header__submenu-icon"><i class="las la-robot"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">AI PTE <span
+                                                class="badge badge--base">Soon</span></span>
+                                        <span class="header__submenu-text">AI scoring and mock tests</span>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="tools.html">Free Tools</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="blog.html">Blog</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="about.html">About</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__widgets">
+                <a href="login.html" class="header__login-link"><i class="las la-user"></i> Log in</a>
+                <a href="register.html" class="btn btn--base">Enroll now</a>
+            </div>
+            <span class="menu__open" role="button" aria-label="Open menu"><i class="las la-bars"></i></span>
+        </div>
+    </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+
+<main>
+
+    <!-- ==================== Page Header Start Here ==================== -->
+<section class="page-header">
+    <div class="container">
+        <nav class="page-header__crumbs" aria-label="Breadcrumb">
+            <a href="index.html" class="page-header__crumb-link">Home</a>
+            <i class="las la-angle-right"></i>
+            <span class="page-header__crumb-current">Free Tools</span>
+        </nav>
+        <h1 class="page-header__title">Free IELTS tools</h1>
+        <p class="page-header__desc">Check your band score, count your words and practice with a real exam timer. Free for everyone, no sign up needed.</p>
+    </div>
+</section>
+<!-- ==================== Page Header End Here ==================== -->
+
+
+    <section class="tools py-120 pb-0">
+        <div class="container">
+            <nav class="tools__nav" aria-label="Tools">
+                <a class="tools__nav-link active" href="#band-calculator"><i class="las la-calculator"></i> Band
+                    calculator</a>
+                <a class="tools__nav-link" href="#raw-converter"><i class="las la-exchange-alt"></i> Raw score
+                    converter</a>
+                <a class="tools__nav-link" href="#word-counter"><i class="las la-font"></i> Word counter</a>
+                <a class="tools__nav-link" href="#exam-timer"><i class="las la-stopwatch"></i> Exam timer</a>
+            </nav>
+
+            <!-- Band calculator -->
+            <div class="tool-block" id="band-calculator">
+                <div class="tool-block__info">
+                    <div class="tool-block__head">
+                        <span class="tool-block__icon"><i class="las la-calculator"></i></span>
+                        <span class="tool-block__no">Tool 01</span>
+                    </div>
+                    <h2 class="tool-block__title">Overall band calculator</h2>
+                    <p class="tool-block__text">Your overall band is the average of your four skill scores. IELTS
+                        rounds it to the nearest half band.</p>
+                    <ul class="tool-block__rules">
+                        <li class="tool-block__rule"><span class="tool-block__rule-key">Average ends in .25</span><strong class="tool-block__rule-value">Rounds up to .5</strong>
+                        </li>
+                        <li class="tool-block__rule"><span class="tool-block__rule-key">Average ends in .75</span><strong class="tool-block__rule-value">Rounds up to the next
+                                band</strong></li>
+                        <li class="tool-block__rule"><span class="tool-block__rule-key">Example: 6.5, 6.5, 5.5, 6.0</span><strong class="tool-block__rule-value">Average 6.125 =
+                                6.0</strong></li>
+                    </ul>
+                </div>
+                <div class="band-calc" data-band-calc>
+                    <div class="band-calc__head">
+                        <span class="band-calc__title"><i class="las la-calculator"></i> Your scores</span>
+                        <button type="button" class="band-calc__reset" data-band-reset>Reset</button>
+                    </div>
+                    <div class="band-calc__grid">
+                        <label class="band-calc__field">
+                            <span class="band-calc__label">Listening</span>
+                            <select class="form-select select2 band-calc__select" data-band-input></select>
+                        </label>
+                        <label class="band-calc__field">
+                            <span class="band-calc__label">Reading</span>
+                            <select class="form-select select2 band-calc__select" data-band-input></select>
+                        </label>
+                        <label class="band-calc__field">
+                            <span class="band-calc__label">Writing</span>
+                            <select class="form-select select2 band-calc__select" data-band-input></select>
+                        </label>
+                        <label class="band-calc__field">
+                            <span class="band-calc__label">Speaking</span>
+                            <select class="form-select select2 band-calc__select" data-band-input></select>
+                        </label>
+                    </div>
+                    <div class="band-calc__result">
+                        <div>
+                            <span class="band-calc__result-label">Your overall band</span>
+                            <span class="band-calc__result-note" data-band-note>Average of four skills, rounded to the
+                                nearest half band.</span>
+                        </div>
+                        <span class="band-calc__result-value" data-band-output>6.5</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Raw score converter -->
+            <div class="tool-block" id="raw-converter">
+                <div class="tool-block__info">
+                    <div class="tool-block__head">
+                        <span class="tool-block__icon"><i class="las la-exchange-alt"></i></span>
+                        <span class="tool-block__no">Tool 02</span>
+                    </div>
+                    <h2 class="tool-block__title">Raw score converter</h2>
+                    <p class="tool-block__text">Got 30 out of 40 on a practice test? Enter your correct answers to see
+                        the band score. Results are a close estimate.</p>
+                </div>
+                <div class="tool-card" data-raw-converter>
+                    <div class="tool-card__body">
+                        <div class="tool-card__fields">
+                            <label class="tool-card__field">
+                                <span class="band-calc__label">Test</span>
+                                <select class="form-select select2" data-raw-type>
+                                    <option value="listening">Listening</option>
+                                    <option value="academic">Reading (Academic)</option>
+                                    <option value="general">Reading (General Training)</option>
+                                </select>
+                            </label>
+                            <label class="tool-card__field">
+                                <span class="band-calc__label">Correct answers (0 to 40)</span>
+                                <input class="form-control" type="number" min="0" max="40" value="30" data-raw-input>
+                            </label>
+                        </div>
+                        <input class="tool-card__range" type="range" min="0" max="40" value="30" data-raw-range
+                            aria-label="Correct answers">
+                    </div>
+                    <div class="band-calc__result">
+                        <div>
+                            <span class="band-calc__result-label">Estimated band</span>
+                            <span class="band-calc__result-note" data-raw-note>30 of 40 correct</span>
+                        </div>
+                        <span class="band-calc__result-value" data-raw-output>7.0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Word counter -->
+            <div class="tool-block" id="word-counter">
+                <div class="tool-block__info">
+                    <div class="tool-block__head">
+                        <span class="tool-block__icon"><i class="las la-pen-nib"></i></span>
+                        <span class="tool-block__no">Tool 03</span>
+                    </div>
+                    <h2 class="tool-block__title">Writing word counter</h2>
+                    <p class="tool-block__text">Paste or type your answer. You lose marks if Task 1 is under 150 words
+                        or Task 2 is under 250 words.</p>
+                </div>
+                <div class="tool-card" data-word-counter>
+                    <div class="tool-card__body">
+                        <div class="tool-card__switch" role="group" aria-label="Writing task">
+                            <button type="button" class="tool-card__switch-btn" data-word-target="150">Task 1 &middot; 150 words</button>
+                            <button type="button" class="tool-card__switch-btn active" data-word-target="250">Task 2 &middot; 250 words</button>
+                        </div>
+                        <textarea class="form-control tool-card__textarea" rows="8" data-word-input
+                            placeholder="Start typing your essay here..."></textarea>
+                        <div class="tool-card__progress">
+                            <span class="tool-card__progress-bar" data-word-bar></span>
+                        </div>
+                        <div class="tool-card__stats">
+                            <span class="tool-card__stat"><strong class="tool-card__stat-value"
+                                    data-word-count>0</strong> words</span>
+                            <span class="tool-card__stat"><strong class="tool-card__stat-value"
+                                    data-char-count>0</strong> characters</span>
+                            <span class="tool-card__status" data-word-status>Write at least 250 words</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exam timer -->
+            <div class="tool-block mb-0" id="exam-timer">
+                <div class="tool-block__info">
+                    <div class="tool-block__head">
+                        <span class="tool-block__icon"><i class="las la-stopwatch"></i></span>
+                        <span class="tool-block__no">Tool 04</span>
+                    </div>
+                    <h2 class="tool-block__title">Exam timer</h2>
+                    <p class="tool-block__text">Practice under real test time. Choose a section and press start.</p>
+                </div>
+                <div class="tool-card" data-exam-timer>
+                    <div class="tool-card__body">
+                        <div class="tool-card__presets">
+                            <button type="button" class="tool-card__preset" data-minutes="30">Listening<span class="tool-card__preset-time">30
+                                    min</span></button>
+                            <button type="button" class="tool-card__preset active" data-minutes="60">Reading<span class="tool-card__preset-time">60
+                                    min</span></button>
+                            <button type="button" class="tool-card__preset" data-minutes="20">Writing Task 1<span class="tool-card__preset-time">20
+                                    min</span></button>
+                            <button type="button" class="tool-card__preset" data-minutes="40">Writing Task 2<span class="tool-card__preset-time">40
+                                    min</span></button>
+                        </div>
+                        <div class="timer__track">
+                            <span class="timer__bar" data-timer-bar></span>
+                        </div>
+                        <div class="timer">
+                            <span class="timer__display" data-timer-display>60:00</span>
+                            <div class="timer__actions">
+                                <button type="button" class="btn btn--base" data-timer-toggle><i
+                                        class="las la-play"></i> Start</button>
+                                <button type="button" class="btn btn-outline--base" data-timer-reset>Reset</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--========================== CTA Section Start ==========================-->
+<section class="cta">
+    <div class="container">
+        <div class="cta__box">
+            <div class="cta__content">
+                <span class="cta__label">Start today</span>
+                <h2 class="cta__title">Find out your band score in 30 minutes. It's free.</h2>
+                <p class="cta__desc">Take the free level test, get a study plan, and see how fast you can reach your
+                    target.</p>
+            </div>
+            <div class="cta__actions">
+                <a href="register.html" class="btn cta__btn">Take the free test <i class="las la-arrow-right"></i></a>
+                <a href="contact.html" class="btn cta__btn-outline">Talk to an advisor</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== CTA Section End ==========================-->
+
+
+</main>
+<!--==========================  Footer Section Start  ==========================-->
+<footer class="footer">
+  <div class="container">
+    <!-- Newsletter -->
+    <div class="row footer__top align-items-center">
+      <div class="col-lg-6">
+        <h2 class="footer__heading">Get study tips and course offers by email.</h2>
+        <p class="footer__subtext">One short email per week. Unsubscribe any time.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="footer__form" action="#" data-demo-form data-success="Thanks! Please check your inbox to confirm.">
+          <input type="email" class="form-control footer__form-input" placeholder="Your email address"
+            aria-label="Your email address" required>
+          <button type="submit" class="btn btn--base footer__form-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="row footer__main">
+      <div class="col-lg-4">
+        <div class="footer__about">
+          <a class="footer__logo" href="index.html">
+            <img class="footer__logo-image" src="assets/images/logo/logo.png" alt="Fast Track International home">
+          </a>
+          <p class="footer__desc">Online IELTS preparation for students who want to study, work or live abroad. Our
+            AI-powered PTE platform is coming soon.</p>
+          <ul class="social__icon dark__social footer__social">
+            <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+            <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Courses</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="ielts-course.html">IELTS Course</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="pte.html">AI PTE (soon)</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="index.html#pricing">Pricing</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="tools.html">Free Tools</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Company</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="about.html">About us</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="blog.html">Blog</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="contact.html">Contact</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="login.html">Student portal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-4">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Contact</h3>
+          <ul class="footer__group-list">
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-map-marker"></i></span>
+              <span class="footer__contact-text">Office address, add here</span>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-phone"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="tel:+8801000000000">+880 1XXX-XXXXXX</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-envelope"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="mailto:email@your-domain.com">email@your-domain.com</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-clock"></i></span>
+              <span class="footer__contact-text">Sat to Thu, 10 AM to 8 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer__bottom">
+      <p class="footer__copyright">&copy; 2026 Fast Track International. All rights reserved.</p>
+      <p class="footer__tagline">IELTS and PTE online learning</p>
+    </div>
+  </div>
+</footer>
+<!--==========================  Footer Section End  ==========================-->
+
+<!--==========================  Sticky Offer Tab Start  ==========================-->
+<aside class="promo-tab" data-promo aria-label="Limited offer">
+  <button type="button" class="promo-tab__toggle" data-promo-toggle aria-expanded="false" aria-controls="promoPanel">
+    <i class="promo-tab__icon las la-gift"></i>
+    <span class="promo-tab__value">70%</span>
+    <span class="promo-tab__label">OFF</span>
+  </button>
+
+  <div class="promo-tab__panel" id="promoPanel">
+    <button type="button" class="promo-tab__close" data-promo-close aria-label="Close offer"><i
+        class="las la-times"></i></button>
+    <span class="promo-tab__eyebrow">Limited time offer</span>
+    <h3 class="promo-tab__title">Complete IELTS Course</h3>
+    <div class="promo-tab__price">
+      <span class="promo-tab__amount">&#2547;6,000</span>
+      <span class="promo-tab__old">&#2547;20,000</span>
+    </div>
+    <span class="promo-tab__ends">Offer ends in</span>
+    <!-- Set the offer end date here -->
+    <div class="promo-tab__timer" data-countdown="2026-12-31T23:59:59+06:00">
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-days>00</span>Days</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-hours>00</span>Hrs</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-minutes>00</span>Min</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-seconds>00</span>Sec</span>
+    </div>
+    <a href="register.html?plan=complete" class="btn btn--base w-100">Claim 70% off <i
+        class="las la-arrow-right"></i></a>
+  </div>
+</aside>
+<!--==========================  Sticky Offer Tab End  ==========================-->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+
+<main>
+  <section class="dashboard">
+    <!-- dashboard sidebar -->
+<aside class="dashboard-sidebar" id="dashboard-sidebar">
+  <div class="dashboard-sidebar__header">
+    <a class="dashboard-sidebar__logo" href="index.html">
+      <img class="dashboard-sidebar__logo-img" src="assets/images/logo/logo.png" alt="logo">
+    </a>
+    <button class="dashboard-sidebar__close dashboard-mobile-only" type="button" aria-label="Close dashboard menu"></button>
+  </div>
+
+
+
+  <div class="dashboard-sidebar__balance">
+    <div class="dashboard-sidebar__balance-top">
+      <span class="dashboard-sidebar__balance-label">Overall Progress</span>
+      <i class="fa-solid fa-chart-line"></i>
+    </div>
+    <h3 class="dashboard-sidebar__balance-amount">68%</h3>
+    <span class="dashboard-sidebar__balance-credit">Target Band Score</span>
+    <p class="dashboard-sidebar__balance-limit">7.5 &middot; Academic</p>
+    <div class="dashboard-sidebar__balance-actions">
+      <a href="#" class="dashboard-sidebar__balance-btn"><i class="fa-solid fa-play"></i> Continue</a>
+      <a href="#" class="dashboard-sidebar__balance-btn dashboard-sidebar__balance-btn--outline"><i class="fa-solid fa-laptop"></i> Mock Test</a>
+    </div>
+  </div>
+
+  <div class="dashboard-sidebar__body">
+    <span class="dashboard-sidebar__nav-title">Main Menu</span>
+    <ul class="dashboard-sidebar__menu">
+      <li class="dashboard-sidebar__menu-item active">
+        <a class="dashboard-sidebar__menu-link" href="dashboard.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-solid fa-book-open"></i><span>My Course</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-solid fa-video"></i><span>Live Classes</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-solid fa-laptop"></i><span>Mock Tests</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-solid fa-pen-nib"></i><span>Writing Feedback</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-solid fa-chart-line"></i><span>Progress &amp; Analytics</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-solid fa-award"></i><span>Certificates</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-regular fa-circle-question"></i><span>Support Ticket</span><small>2</small></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-regular fa-user"></i><span>Profile</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="#"><i class="fa-solid fa-lock"></i><span>Change Password</span></a>
+      </li>
+      <li class="dashboard-sidebar__menu-item">
+        <a class="dashboard-sidebar__menu-link" href="login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Logout</span></a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="dashboard-sidebar__help">
+    <span class="dashboard-sidebar__help-icon"><i class="fa-solid fa-headset"></i></span>
+    <div>
+      <p class="dashboard-sidebar__help-title">Need Help?</p>
+      <a class="dashboard-sidebar__help-link" href="mailto:email@your-domain.com">Contact Support</a>
+    </div>
+  </div>
+</aside>
+<!-- dashboard sidebar -->
+
+
+    <div class="dashboard-content">
+      <!-- dashboard header -->
+<header class="dashboard-header">
+  <div class="dashboard-header__left">
+    <button class="dashboard-header__menu dashboard-mobile-only" type="button" aria-label="Open dashboard menu" data-toggle="offcanvas-sidebar" data-target="#dashboard-sidebar">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <form class="dashboard-header__search">
+      <input class="dashboard-header__search-input" type="text" placeholder="Search lessons, tests..." aria-label="Search lessons and tests">
+      <button class="dashboard-header__search-btn" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </form>
+  </div>
+
+  <div class="dashboard-header__right">
+    <div class="dashboard-header__profile dropdown">
+      <button class="dashboard-header__avatar" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+        <span class="dashboard-header__avatar-text">NR</span>
+      </button>
+      <div class="dropdown-menu dropdown-menu-end dashboard-header__dropdown">
+        <div class="dashboard-header__dropdown-user">
+          <span class="dashboard-header__dropdown-avatar">NR</span>
+          <div>
+            <div class="h6 dashboard-header__dropdown-name">Nadia Rahman</div>
+            <p>IELTS Academic Student</p>
+          </div>
+        </div>
+        <a class="dropdown-item" href="#">
+          <i class="fa-regular fa-user"></i>
+          My Profile
+        </a>
+        <a class="dropdown-item" href="#">
+          <i class="fa-solid fa-gear"></i>
+          Settings
+        </a>
+        <a class="dropdown-item" href="#">
+          <i class="fa-solid fa-award"></i>
+          Certificates
+        </a>
+        <div class="dropdown-divider"></div>
+        <a class="dropdown-item dashboard-header__dropdown-logout" href="login.html">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          Logout
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- dashboard header -->
+
+
+      <div class="dashboard-body">
+        <div class="dashboard-welcome">
+          <div class="dashboard-welcome__content">
+            <span class="dashboard-welcome__subtitle">Student Portal</span>
+            <h1 class="dashboard-welcome__title">Welcome back, Nadia</h1>
+            <p class="dashboard-welcome__text">
+              Track your lessons, mock test scores and certificate for the
+              Complete IELTS course, all in one place.
+            </p>
+          </div>
+          <div class="dashboard-welcome__actions">
+            <a class="dashboard-btn dashboard-btn--light" href="#"><i class="fa-solid fa-play"></i> Continue lesson</a>
+            <a class="dashboard-btn dashboard-btn--white" href="#"><i class="fa-solid fa-calendar-check"></i> Book mock test</a>
+          </div>
+        </div>
+
+        <div class="dashboard-summary">
+          <div class="dashboard-summary__card">
+            <span class="dashboard-summary__icon dashboard-summary__icon--base"><i class="fa-solid fa-chart-pie"></i></span>
+            <span class="dashboard-summary__label">Course Progress</span>
+            <div class="h3 dashboard-summary__value">68%</div>
+            <p class="dashboard-summary__meta dashboard-summary__meta--up">
+              <i class="fa-solid fa-arrow-trend-up"></i> 12% this week
+            </p>
+          </div>
+          <div class="dashboard-summary__card">
+            <span class="dashboard-summary__icon dashboard-summary__icon--green"><i class="fa-solid fa-laptop"></i></span>
+            <span class="dashboard-summary__label">Mock Tests Taken</span>
+            <div class="h3 dashboard-summary__value">06</div>
+            <p class="dashboard-summary__meta">2 scheduled</p>
+          </div>
+          <div class="dashboard-summary__card">
+            <span class="dashboard-summary__icon dashboard-summary__icon--orange"><i class="fa-solid fa-star"></i></span>
+            <span class="dashboard-summary__label">Estimated Band</span>
+            <div class="h3 dashboard-summary__value">6.5</div>
+            <p class="dashboard-summary__meta">Target 7.5</p>
+          </div>
+          <div class="dashboard-summary__card">
+            <span class="dashboard-summary__icon dashboard-summary__icon--blue"><i class="fa-solid fa-video"></i></span>
+            <span class="dashboard-summary__label">Live Classes Attended</span>
+            <div class="h3 dashboard-summary__value">18</div>
+            <p class="dashboard-summary__meta">Next: today, 8:00 PM</p>
+          </div>
+        </div>
+
+        <div class="row gy-4">
+          <div class="col-lg-6">
+            <div class="dashboard-panel dashboard-panel--overview">
+              <div class="dashboard-panel__header">
+                <div>
+                  <span class="dashboard-panel__subtitle">Latest mock test</span>
+                  <h4 class="dashboard-panel__title">Skill Scores</h4>
+                </div>
+              </div>
+              <div class="dashboard-overview">
+                <div class="dashboard-overview__item">
+                  <span class="dashboard-overview__icon dashboard-overview__icon--base"><i class="fa-solid fa-headphones"></i></span>
+                  <div class="dashboard-overview__content">
+                    <span class="dashboard-overview__label">Listening</span>
+                    <h5 class="dashboard-overview__value">Band 7.0</h5>
+                  </div>
+                  <span class="dashboard-overview__badge dashboard-overview__badge--up">+0.5</span>
+                </div>
+                <div class="dashboard-overview__item">
+                  <span class="dashboard-overview__icon dashboard-overview__icon--green"><i class="fa-solid fa-book-open"></i></span>
+                  <div class="dashboard-overview__content">
+                    <span class="dashboard-overview__label">Reading</span>
+                    <h5 class="dashboard-overview__value">Band 6.5</h5>
+                  </div>
+                  <span class="dashboard-overview__badge dashboard-overview__badge--up">+0.5</span>
+                </div>
+                <div class="dashboard-overview__item">
+                  <span class="dashboard-overview__icon dashboard-overview__icon--orange"><i class="fa-solid fa-pen-nib"></i></span>
+                  <div class="dashboard-overview__content">
+                    <span class="dashboard-overview__label">Writing</span>
+                    <h5 class="dashboard-overview__value">Band 6.0</h5>
+                  </div>
+                  <span class="dashboard-overview__badge">0.0</span>
+                </div>
+                <div class="dashboard-overview__item">
+                  <span class="dashboard-overview__icon dashboard-overview__icon--base"><i class="fa-solid fa-microphone"></i></span>
+                  <div class="dashboard-overview__content">
+                    <span class="dashboard-overview__label">Speaking</span>
+                    <h5 class="dashboard-overview__value">Band 6.5</h5>
+                  </div>
+                  <span class="dashboard-overview__badge dashboard-overview__badge--up">+1.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="dashboard-panel dashboard-panel--status">
+              <div class="dashboard-panel__header">
+                <div>
+                  <span class="dashboard-panel__subtitle">Complete IELTS</span>
+                  <h4 class="dashboard-panel__title">Course Progress</h4>
+                </div>
+              </div>
+              <div class="dashboard-progress">
+                <div class="dashboard-progress__circle">
+                  <!-- 68% of circumference (2πr ≈ 263.9) -->
+                  <svg class="dashboard-progress__ring" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle class="dashboard-progress__ring-track" cx="50" cy="50" r="42"></circle>
+                    <circle class="dashboard-progress__ring-value" cx="50" cy="50" r="42"
+                      stroke-dasharray="179.5 263.9"></circle>
+                  </svg>
+                  <span class="dashboard-progress__number">68%</span>
+                  <span class="dashboard-progress__text">Complete</span>
+                </div>
+                <div class="dashboard-progress__list">
+                  <p class="dashboard-progress__item">
+                    <span class="dashboard-progress__dot dashboard-progress__dot--base"></span>
+                    Lessons completed <strong class="dashboard-progress__value">41 / 60</strong>
+                  </p>
+                  <p class="dashboard-progress__item">
+                    <span class="dashboard-progress__dot dashboard-progress__dot--green"></span>
+                    Quizzes passed <strong class="dashboard-progress__value">22</strong>
+                  </p>
+                  <p class="dashboard-progress__item">
+                    <span class="dashboard-progress__dot dashboard-progress__dot--orange"></span>
+                    Next module <strong class="dashboard-progress__value">Writing Task 2</strong>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="dashboard-panel dashboard-panel--activity">
+              <div class="dashboard-panel__header">
+                <div>
+                  <span class="dashboard-panel__subtitle">This week</span>
+                  <h4 class="dashboard-panel__title">Recent Activity</h4>
+                </div>
+              </div>
+              <div class="dashboard-activity">
+                <div class="dashboard-activity__item">
+                  <span class="dashboard-activity__icon dashboard-activity__icon--green"><i class="fa-solid fa-laptop"></i></span>
+                  <div class="dashboard-activity__content">
+                    <h5 class="h6 dashboard-activity__title">Mock Test 6 completed <span>Band 6.5</span></h5>
+                    <p class="dashboard-activity__time">Today, 10:30 AM</p>
+                  </div>
+                </div>
+                <div class="dashboard-activity__item">
+                  <span class="dashboard-activity__icon dashboard-activity__icon--orange"><i class="fa-solid fa-pen-nib"></i></span>
+                  <div class="dashboard-activity__content">
+                    <h5 class="h6 dashboard-activity__title">Writing Task 2 marked <span>Band 6.0</span></h5>
+                    <p class="dashboard-activity__time">Yesterday, 04:20 PM</p>
+                  </div>
+                </div>
+                <div class="dashboard-activity__item">
+                  <span class="dashboard-activity__icon dashboard-activity__icon--base"><i class="fa-solid fa-video"></i></span>
+                  <div class="dashboard-activity__content">
+                    <h5 class="h6 dashboard-activity__title">Live class attended <span>Speaking</span></h5>
+                    <p class="dashboard-activity__time">2 days ago</p>
+                  </div>
+                </div>
+                <a class="dashboard-link" href="#">View all activity <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="dashboard-panel dashboard-panel--table">
+              <div class="dashboard-panel__header">
+                <div>
+                  <span class="dashboard-panel__subtitle">Schedule</span>
+                  <h4 class="dashboard-panel__title">Upcoming Live Classes</h4>
+                </div>
+                <a class="dashboard-link dashboard-link--inline" href="#">View all <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+              <div class="dashboard-table-wrap">
+                <table class="dashboard-table">
+                  <thead>
+                    <tr>
+                      <th>Module</th>
+                      <th>Topic</th>
+                      <th>Date</th>
+                      <th>Time</th>
+                      <th>Status</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td data-label="Module">Writing</td>
+                      <td data-label="Topic">Task 2: Opinion essays</td>
+                      <td data-label="Date">26 Nov 2026</td>
+                      <td data-label="Time">8:00 PM</td>
+                      <td data-label="Status"><span class="dashboard-status">Today</span></td>
+                      <td data-label="Action"><a class="dashboard-table__action" href="#" aria-label="Join class"><i class="fa-solid fa-video"></i></a></td>
+                    </tr>
+                    <tr>
+                      <td data-label="Module">Speaking</td>
+                      <td data-label="Topic">Part 2: Cue cards</td>
+                      <td data-label="Date">28 Nov 2026</td>
+                      <td data-label="Time">7:30 PM</td>
+                      <td data-label="Status"><span class="dashboard-status">Booked</span></td>
+                      <td data-label="Action"><a class="dashboard-table__action" href="#" aria-label="View class"><i class="fa-regular fa-eye"></i></a></td>
+                    </tr>
+                    <tr>
+                      <td data-label="Module">Reading</td>
+                      <td data-label="Topic">True / False / Not Given</td>
+                      <td data-label="Date">30 Nov 2026</td>
+                      <td data-label="Time">8:00 PM</td>
+                      <td data-label="Status"><span class="dashboard-status">Booked</span></td>
+                      <td data-label="Action"><a class="dashboard-table__action" href="#" aria-label="View class"><i class="fa-regular fa-eye"></i></a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="dashboard-panel dashboard-panel--actions">
+              <div class="dashboard-panel__header">
+                <div>
+                  <span class="dashboard-panel__subtitle">Shortcuts</span>
+                  <h4 class="dashboard-panel__title">Quick Actions</h4>
+                </div>
+              </div>
+              <div class="dashboard-actions">
+                <a class="dashboard-action" href="#"><i class="fa-solid fa-play"></i><span>Continue Lesson</span></a>
+                <a class="dashboard-action" href="#"><i class="fa-solid fa-laptop"></i><span>Mock Test</span></a>
+                <a class="dashboard-action" href="#"><i class="fa-solid fa-pen-nib"></i><span>Submit Writing</span></a>
+                <a class="dashboard-action" href="#"><i class="fa-solid fa-award"></i><span>Certificate</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>

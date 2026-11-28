@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>OVO - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/lenis.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Fast Track">
+        <span class="loader__bar"></span>
+    </div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<!--==========================  Offcanvas Section Start  ==========================-->
+<div class="offcanvas__area">
+    <div class="offcanvas__topbar">
+        <a href="index.html" class="offcanvas__logo"><img class="offcanvas__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+        <span class="menu__close" role="button" aria-label="Close menu"><i class="las la-times"></i></span>
+    </div>
+    <div class="offcanvas__main">
+        <nav class="offcanvas__menu" aria-label="Mobile menu">
+            <ul class="offcanvas__menu-list">
+                <li><a class="offcanvas__menu-link" href="index.html">Home</a></li>
+                <li><a class="offcanvas__menu-link" href="ielts-course.html">IELTS Course</a></li>
+                <li><a class="offcanvas__menu-link" href="pte.html">AI PTE <span class="badge badge--base">Soon</span></a></li>
+                <li><a class="offcanvas__menu-link" href="tools.html">Free Tools</a></li>
+                <li><a class="offcanvas__menu-link" href="blog.html">Blog</a></li>
+                <li><a class="offcanvas__menu-link" href="about.html">About</a></li>
+                <li><a class="offcanvas__menu-link" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas__actions">
+            <a href="register.html" class="btn btn--base w-100">Enroll now</a>
+            <a href="login.html" class="btn btn-outline--base w-100">Log in</a>
+        </div>
+    </div>
+</div>
+<!--==========================  Offcanvas Section End  ==========================-->
+
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header__area">
+    <div class="container">
+        <div class="header__main">
+            <div class="header__logo">
+                <a href="index.html"><img class="header__logo-img" src="assets/images/logo/logo.png" alt="Fast Track International home"></a>
+            </div>
+
+            <nav class="header__menu" aria-label="Main menu">
+                <ul class="header__menu-list">
+                    <li class="header__menu-item"><a class="header__menu-link" href="index.html">Home</a></li>
+                    <li class="header__menu-item header__menu-item--sub">
+                        <a class="header__menu-link" href="ielts-course.html">Courses <i
+                                class="las la-angle-down"></i></a>
+                        <ul class="header__submenu">
+                            <li>
+                                <a class="header__submenu-link" href="ielts-course.html">
+                                    <span class="header__submenu-icon"><i class="las la-book-open"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">IELTS Course</span>
+                                        <span class="header__submenu-text">Academic and General Training</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="header__submenu-link" href="pte.html">
+                                    <span class="header__submenu-icon"><i class="las la-robot"></i></span>
+                                    <span class="header__submenu-content">
+                                        <span class="header__submenu-title">AI PTE <span
+                                                class="badge badge--base">Soon</span></span>
+                                        <span class="header__submenu-text">AI scoring and mock tests</span>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="tools.html">Free Tools</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="blog.html">Blog</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="about.html">About</a></li>
+                    <li class="header__menu-item"><a class="header__menu-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__widgets">
+                <a href="login.html" class="header__login-link"><i class="las la-user"></i> Log in</a>
+                <a href="register.html" class="btn btn--base">Enroll now</a>
+            </div>
+            <span class="menu__open" role="button" aria-label="Open menu"><i class="las la-bars"></i></span>
+        </div>
+    </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+
+<main>
+
+    <!-- ==================== Page Header Start Here ==================== -->
+<section class="page-header">
+    <div class="container">
+        <nav class="page-header__crumbs" aria-label="Breadcrumb">
+            <a href="index.html" class="page-header__crumb-link">Home</a>
+            <i class="las la-angle-right"></i>
+            <span class="page-header__crumb-current">About</span>
+        </nav>
+        <h1 class="page-header__title">We help students reach the score they need</h1>
+        <p class="page-header__desc">Fast Track International is an online English test school. We prepare students for IELTS today and for PTE very soon.</p>
+    </div>
+</section>
+<!-- ==================== Page Header End Here ==================== -->
+
+
+    <!-- Story -->
+    <section class="story py-120">
+        <div class="container">
+            <div class="row gy-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="story__media">
+                        <div class="story__frame">
+                            <img class="story__img fit--img" src="assets/images/thumbs/destination.jpg"
+                                alt="Student looking at Sydney Harbour at sunset">
+                        </div>
+                        <div class="story__badge">
+                            <span class="story__badge-icon"><i class="las la-calendar-check"></i></span>
+                            <span>
+                                <span class="story__badge-value">2019</span>
+                                <span class="story__badge-label">Teaching since</span>
+                            </span>
+                        </div>
+                        <div class="story__chip">
+                            <span class="story__chip-icon"><i class="las la-award"></i></span>
+                            <span>
+                                <strong class="story__chip-value">8.0+</strong>
+                                <span class="story__chip-label">Teacher band scores</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 offset-lg-1">
+                    <div class="section__heading section__heading--left mb-4">
+                        <span class="section__heading-subtitle">Our story</span>
+                        <h2 class="section__heading-title">Good teaching should not depend on where you live</h2>
+                    </div>
+                    <div class="story__text">
+                        <p class="story__para">We started as a small classroom in Dhaka. Our students did well, but many
+                            others could not travel to join us.</p>
+                        <p class="story__para">So we moved online. Today our students join live classes from home, take
+                            real-format mock tests and get feedback from teachers who scored 8.0 or higher.</p>
+                    </div>
+                    <ul class="story__points">
+                        <li class="story__point"><i class="las la-check"></i> Live classes you join from home</li>
+                        <li class="story__point"><i class="las la-check"></i> Mock tests in the real computer format</li>
+                        <li class="story__point"><i class="las la-check"></i> Feedback from teachers with 8.0+</li>
+                    </ul>
+                    <div class="story__quote">
+                        <i class="las la-quote-left"></i>
+                        <p>Our goal is simple: help you get the score you need, in as little time as possible, for a
+                            fair price.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--========================== Stats Section Start ==========================-->
+<section class="stats">
+    <div class="container">
+        <div class="stats__grid">
+            <div class="stats__item" data-reveal>
+                <span class="stats__number">60+</span>
+                <span class="stats__label">Video lessons for all four skills</span>
+            </div>
+            <div class="stats__item" data-reveal>
+                <span class="stats__number">40h</span>
+                <span class="stats__label">Live classes with real teachers</span>
+            </div>
+            <div class="stats__item" data-reveal>
+                <span class="stats__number">20</span>
+                <span class="stats__label">Full mock tests in the real format</span>
+            </div>
+            <div class="stats__item" data-reveal>
+                <span class="stats__number">24/7</span>
+                <span class="stats__label">Support when you are stuck</span>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Stats Section End ==========================-->
+
+
+    <!-- Journey -->
+    <section class="journey py-120">
+        <div class="container">
+            <div class="section__heading section__heading--left">
+                <span class="section__heading-subtitle">Our journey</span>
+                <h2 class="section__heading-title">From one classroom to students everywhere</h2>
+            </div>
+            <ol class="journey__list">
+                <li class="journey__step">
+                    <span class="journey__dot"><i class="las la-school"></i></span>
+                    <span class="journey__when">2019</span>
+                    <h3 class="journey__title">Started in Dhaka</h3>
+                    <p class="journey__text">A small classroom where our first students got the scores they needed.</p>
+                </li>
+                <li class="journey__step">
+                    <span class="journey__dot"><i class="las la-laptop"></i></span>
+                    <span class="journey__when">Next step</span>
+                    <h3 class="journey__title">Moved online</h3>
+                    <p class="journey__text">Students who could not travel to us could now join every class from home.</p>
+                </li>
+                <li class="journey__step">
+                    <span class="journey__dot"><i class="las la-graduation-cap"></i></span>
+                    <span class="journey__when">Today</span>
+                    <h3 class="journey__title">Complete IELTS course</h3>
+                    <p class="journey__text">Live classes, video lessons, marked writing and full mock tests in one place.</p>
+                </li>
+                <li class="journey__step journey__step--soon">
+                    <span class="journey__dot"><i class="las la-robot"></i></span>
+                    <span class="journey__when">Coming soon</span>
+                    <h3 class="journey__title">AI PTE preparation</h3>
+                    <p class="journey__text">AI scoring and mock tests for students who choose PTE.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="values py-120">
+        <div class="container">
+            <div class="section__heading section__heading--split">
+                <div>
+                    <span class="section__heading-subtitle">How we teach</span>
+                    <h2 class="section__heading-title mb-0">Four things we never change</h2>
+                </div>
+                <a href="ielts-course.html" class="btn btn--base">See the course <i class="las la-arrow-right"></i></a>
+            </div>
+            <div class="value-grid">
+                <div class="value-card">
+                    <span class="value-card__icon"><i class="las la-lightbulb"></i></span>
+                    <h3 class="value-card__title">Clear lessons</h3>
+                    <p class="value-card__text">Short videos in simple English. One idea per lesson, with an example
+                        you can use right away.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-card__icon"><i class="las la-comment-dots"></i></span>
+                    <h3 class="value-card__title">Honest feedback</h3>
+                    <p class="value-card__text">Teachers mark your work with the real IELTS criteria and tell you
+                        exactly what to fix.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-card__icon"><i class="las la-desktop"></i></span>
+                    <h3 class="value-card__title">Real practice</h3>
+                    <p class="value-card__text">Our mock tests copy the real computer test, so nothing on test day
+                        is new to you.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-card__icon"><i class="las la-hand-holding-usd"></i></span>
+                    <h3 class="value-card__title">Fair price</h3>
+                    <p class="value-card__text">One payment, no monthly fees and a full refund in the first week if
+                        it is not right for you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team py-120 pb-0">
+        <div class="container">
+            <div class="section__heading section__heading--split">
+                <div>
+                    <span class="section__heading-subtitle">Our teachers</span>
+                    <h2 class="section__heading-title mb-0">Experienced, certified and friendly</h2>
+                </div>
+                <a href="contact.html" class="btn btn-outline--base">Teach with us <i class="las la-arrow-right"></i></a>
+            </div>
+            <div class="row g-4">
+                <div class="col-xl-3 col-sm-6">
+                    <div class="teacher teacher--card">
+                        <div class="teacher__photo">
+                            <img src="assets/images/teachers/farhana-rahman.jpg" alt="Farhana Rahman">
+                            <span class="teacher__spec">Writing</span>
+                            <span class="teacher__verified" title="Verified teacher"><i class="las la-check"></i></span>
+                        </div>
+                        <div class="teacher__body">
+                            <h3 class="teacher__name">Farhana Rahman</h3>
+                            <span class="teacher__role">Head teacher</span>
+                            <div class="teacher__facts">
+                                <div class="teacher__fact">
+                                    <strong class="teacher__fact-value">9 yrs</strong>
+                                    <span class="teacher__fact-label">Teaching</span>
+                                </div>
+                                <div class="teacher__fact">
+                                    <strong class="teacher__fact-value"><i class="las la-star"></i> IELTS 8.5</strong>
+                                    <span class="teacher__fact-label">Band score</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-sm-6">
+                    <div class="teacher teacher--card">
+                        <div class="teacher__photo">
+                            <img src="assets/images/teachers/mahmud-islam.jpg" alt="Mahmud Islam">
+                            <span class="teacher__spec">Reading &amp; Listening</span>
+                            <span class="teacher__verified" title="Verified teacher"><i class="las la-check"></i></span>
+                        </div>
+                        <div class="teacher__body">
+                            <h3 class="teacher__name">Mahmud Islam</h3>
+                            <span class="teacher__role">Reading &amp; Listening teacher</span>
+                            <div class="teacher__facts">
+                                <div class="teacher__fact">
+                                    <strong class="teacher__fact-value">7 yrs</strong>
+                                    <span class="teacher__fact-label">Teaching</span>
+                                </div>
+                                <div class="teacher__fact">
+                                    <strong class="teacher__fact-value"><i class="las la-star"></i> IELTS 8.0</strong>
+                                    <span class="teacher__fact-label">Band score</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-sm-6">
+                    <div class="teacher teacher--card">
+                        <div class="teacher__photo">
+                            <img src="assets/images/teachers/anika-chowdhury.jpg" alt="Anika Chowdhury">
+                            <span class="teacher__spec">Speaking</span>
+                            <span class="teacher__verified" title="Verified teacher"><i class="las la-check"></i></span>
+                        </div>
+                        <div class="teacher__body">
+                            <h3 class="teacher__name">Anika Chowdhury</h3>
+                            <span class="teacher__role">Speaking coach</span>
+                            <div class="teacher__facts">
+                                <div class="teacher__fact">
+                                    <strong class="teacher__fact-value">6 yrs</strong>
+                                    <span class="teacher__fact-label">Teaching</span>
+                                </div>
+                                <div class="teacher__fact">
+                                    <strong class="teacher__fact-value"><i class="las la-star"></i> CELTA</strong>
+                                    <span class="teacher__fact-label">Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-sm-6">
+                    <div class="teacher teacher--card">
+                        <div class="teacher__photo">
+                            <img src="assets/images/teachers/shakil-hossain.jpg" alt="Shakil Hossain">
+                            <span class="teacher__spec">PTE</span>
+                            <span class="teacher__verified" title="Verified teacher"><i class="las la-check"></i></span>
+                        </div>
+                        <div class="teacher__body">
+                            <h3 class="teacher__name">Shakil Hossain</h3>
+                            <span class="teacher__role">PTE lead (coming soon)</span>
+                            <div class="teacher__facts">
+                                <div class="teacher__fact">
+                                    <strong class="teacher__fact-value">5 yrs</strong>
+                                    <span class="teacher__fact-label">Teaching</span>
+                                </div>
+                                <div class="teacher__fact">
+                                    <strong class="teacher__fact-value"><i class="las la-star"></i> PTE 84</strong>
+                                    <span class="teacher__fact-label">PTE score</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--========================== CTA Section Start ==========================-->
+<section class="cta">
+    <div class="container">
+        <div class="cta__box">
+            <div class="cta__content">
+                <span class="cta__label">Start today</span>
+                <h2 class="cta__title">Find out your band score in 30 minutes. It's free.</h2>
+                <p class="cta__desc">Take the free level test, get a study plan, and see how fast you can reach your
+                    target.</p>
+            </div>
+            <div class="cta__actions">
+                <a href="register.html" class="btn cta__btn">Take the free test <i class="las la-arrow-right"></i></a>
+                <a href="contact.html" class="btn cta__btn-outline">Talk to an advisor</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== CTA Section End ==========================-->
+
+
+</main>
+<!--==========================  Footer Section Start  ==========================-->
+<footer class="footer">
+  <div class="container">
+    <!-- Newsletter -->
+    <div class="row footer__top align-items-center">
+      <div class="col-lg-6">
+        <h2 class="footer__heading">Get study tips and course offers by email.</h2>
+        <p class="footer__subtext">One short email per week. Unsubscribe any time.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="footer__form" action="#" data-demo-form data-success="Thanks! Please check your inbox to confirm.">
+          <input type="email" class="form-control footer__form-input" placeholder="Your email address"
+            aria-label="Your email address" required>
+          <button type="submit" class="btn btn--base footer__form-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="row footer__main">
+      <div class="col-lg-4">
+        <div class="footer__about">
+          <a class="footer__logo" href="index.html">
+            <img class="footer__logo-image" src="assets/images/logo/logo.png" alt="Fast Track International home">
+          </a>
+          <p class="footer__desc">Online IELTS preparation for students who want to study, work or live abroad. Our
+            AI-powered PTE platform is coming soon.</p>
+          <ul class="social__icon dark__social footer__social">
+            <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+            <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Courses</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="ielts-course.html">IELTS Course</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="pte.html">AI PTE (soon)</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="index.html#pricing">Pricing</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="tools.html">Free Tools</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Company</h3>
+          <ul class="footer__group-list">
+            <li class="footer__group-item"><a class="footer__group-link" href="about.html">About us</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="blog.html">Blog</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="contact.html">Contact</a></li>
+            <li class="footer__group-item"><a class="footer__group-link" href="login.html">Student portal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-4">
+        <div class="footer__group">
+          <h3 class="footer__group-title">Contact</h3>
+          <ul class="footer__group-list">
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-map-marker"></i></span>
+              <span class="footer__contact-text">Office address, add here</span>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-phone"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="tel:+8801000000000">+880 1XXX-XXXXXX</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-envelope"></i></span>
+              <a class="footer__contact-text footer__contact-link" href="mailto:email@your-domain.com">email@your-domain.com</a>
+            </li>
+            <li class="footer__contact">
+              <span class="footer__contact-icon"><i class="las la-clock"></i></span>
+              <span class="footer__contact-text">Sat to Thu, 10 AM to 8 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer__bottom">
+      <p class="footer__copyright">&copy; 2026 Fast Track International. All rights reserved.</p>
+      <p class="footer__tagline">IELTS and PTE online learning</p>
+    </div>
+  </div>
+</footer>
+<!--==========================  Footer Section End  ==========================-->
+
+<!--==========================  Sticky Offer Tab Start  ==========================-->
+<aside class="promo-tab" data-promo aria-label="Limited offer">
+  <button type="button" class="promo-tab__toggle" data-promo-toggle aria-expanded="false" aria-controls="promoPanel">
+    <i class="promo-tab__icon las la-gift"></i>
+    <span class="promo-tab__value">70%</span>
+    <span class="promo-tab__label">OFF</span>
+  </button>
+
+  <div class="promo-tab__panel" id="promoPanel">
+    <button type="button" class="promo-tab__close" data-promo-close aria-label="Close offer"><i
+        class="las la-times"></i></button>
+    <span class="promo-tab__eyebrow">Limited time offer</span>
+    <h3 class="promo-tab__title">Complete IELTS Course</h3>
+    <div class="promo-tab__price">
+      <span class="promo-tab__amount">&#2547;6,000</span>
+      <span class="promo-tab__old">&#2547;20,000</span>
+    </div>
+    <span class="promo-tab__ends">Offer ends in</span>
+    <!-- Set the offer end date here -->
+    <div class="promo-tab__timer" data-countdown="2026-12-31T23:59:59+06:00">
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-days>00</span>Days</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-hours>00</span>Hrs</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-minutes>00</span>Min</span>
+      <span class="promo-tab__unit"><span class="promo-tab__num" data-countdown-seconds>00</span>Sec</span>
+    </div>
+    <a href="register.html?plan=complete" class="btn btn--base w-100">Claim 70% off <i
+        class="las la-arrow-right"></i></a>
+  </div>
+</aside>
+<!--==========================  Sticky Offer Tab End  ==========================-->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+<!-- GSAP Js -->
+<script src="assets/js/gsap.min.js"></script>
+<!-- GSAP ScrollTrigger Js -->
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<!-- GSAP SplitText Js -->
+<script src="assets/js/SplitText.min.js"></script>
+<!-- lenis.min Js -->
+<script src="assets/js/lenis.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>
