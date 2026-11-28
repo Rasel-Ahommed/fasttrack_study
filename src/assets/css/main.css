@@ -3911,7 +3911,7 @@ input[type=number] {
 
 .header__logo-img {
     display: block;
-    width: 140px;
+    width: 180px;
 }
 
 /* ---------- Desktop menu ---------- */
@@ -4242,7 +4242,7 @@ input[type=number] {
 
 .footer__main {
     row-gap: 40px;
-    padding: 56px 0 64px;
+    padding: 48px 0 48px;
 }
 
 .footer__about {
@@ -4250,13 +4250,12 @@ input[type=number] {
 }
 
 .footer__logo {
-    margin-bottom: 22px;
+    margin-bottom: 12px;
 }
 
 .footer__logo-image {
-    height: 40px;
+    height: 52px;
     width: auto;
-    filter: invert(1) hue-rotate(180deg);
 }
 
 @media screen and (max-width: 767px) {
@@ -4364,7 +4363,7 @@ input[type=number] {
     }
 
     .footer__main {
-        padding: 48px 0 56px;
+        padding: 48px 0 48px
     }
 }
 
